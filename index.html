@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 :root{
  --navy:#07152e;--blue:#1558d6;--blue2:#2874f0;--orange:#ff8a35;
@@ -118,18 +119,26 @@ h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.2px}
 .step p{font-size:12px;color:var(--muted);line-height:1.85}
 
 /* PACKAGES */
+.package-groups{display:grid;gap:38px}
+.package-group-title{
+ display:flex;align-items:center;justify-content:space-between;gap:15px;
+ margin-bottom:18px;padding-bottom:15px;border-bottom:1px solid var(--line);
+}
+.package-group-title h3{font-size:23px;color:var(--navy)}
+.package-group-title span{font-size:11px;font-weight:800;color:var(--blue);letter-spacing:1px;text-transform:uppercase}
 .pricing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.price-card{min-width:0;border:1px solid var(--line);border-radius:16px;padding:30px;background:white;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.price-card{min-width:0;border:1px solid var(--line);border-radius:16px;padding:27px;background:white;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
 .price-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #10264b12}
-.price-card.featured{border:2px solid var(--blue)}
+.price-card.featured{border:2px solid var(--blue);position:relative}
 .price-card h3{font-size:19px}
-.price-card .desc{font-size:12px;color:var(--muted);margin:10px 0 20px}
+.price-card .desc{font-size:12px;color:var(--muted);margin:10px 0 20px;min-height:38px}
 .price{font:800 32px Manrope;color:var(--navy);margin-bottom:20px}
 .price small{font:500 11px 'DM Sans';color:var(--muted)}
 .price-list{list-style:none;display:grid;gap:13px;margin-bottom:28px;flex:1}
-.price-list li{font-size:12px;color:#5c687c}
+.price-list li{font-size:12px;color:#5c687c;line-height:1.5}
 .price-list li:before{content:"✓";color:var(--blue);font-weight:800;margin-right:9px}
 .price-card .btn{width:100%}
+.package-badge{display:inline-block;background:#edf4ff;color:var(--blue);font-size:10px;font-weight:800;padding:6px 10px;border-radius:20px;margin-bottom:15px;align-self:flex-start}
 
 /* FAQ */
 .faq-list{max-width:800px;margin:auto;display:grid;gap:12px}
@@ -146,7 +155,12 @@ details p{color:var(--muted);font-size:13px;line-height:1.8;padding-top:14px}
 .cta .btn{background:white;color:var(--navy);border-color:white}
 footer{background:#061329;color:white;padding:55px 0 25px}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:45px;padding-bottom:38px}
-footer .brand img{width:135px;height:54px;filter:brightness(0) invert(1);object-fit:contain;object-position:left center}
+footer .brand{
+ display:inline-flex;background:#fff;padding:5px 12px;border-radius:8px;
+}
+footer .brand img{
+ width:135px;height:54px;object-fit:contain;object-position:left center;
+}
 footer p{color:#a9b8ce;font-size:12px;line-height:1.9;margin-top:16px;max-width:330px}
 footer h4{font-size:13px;margin-bottom:17px}
 .footer-links{display:grid;gap:12px;color:#b6c4d8;font-size:12px}
@@ -170,9 +184,11 @@ footer h4{font-size:13px;margin-bottom:17px}
 @media(max-width:900px){
  .navlinks{gap:16px}
  .hero-grid{gap:32px}
- .services,.pricing{gap:15px}
+ .services{gap:15px}
  .service-card{padding:24px}
  .process{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pricing{gap:12px}
+ .price-card{padding:20px}
 }
 
 /* MOBILE */
@@ -199,7 +215,7 @@ footer h4{font-size:13px;margin-bottom:17px}
  .section-head{margin-bottom:34px}
  .section-head h2{font-size:30px}
  .section-head p{font-size:13px}
- .services,.pricing{grid-template-columns:minmax(0,1fr);gap:15px}
+ .services{grid-template-columns:minmax(0,1fr);gap:15px}
  .service-card{padding:26px}
  .service-card p{min-height:0}
  .about-grid{grid-template-columns:minmax(0,1fr);gap:32px}
@@ -209,6 +225,9 @@ footer h4{font-size:13px;margin-bottom:17px}
  .process{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
  .step{padding:20px 16px}
  .step-no{margin-bottom:16px}
+ .pricing{grid-template-columns:minmax(0,1fr);gap:14px}
+ .price-card{padding:25px}
+ .package-group-title h3{font-size:20px}
  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
  .footer-grid>div:first-child{grid-column:1/-1}
  .trust-inner{justify-content:center;gap:14px}
@@ -225,8 +244,8 @@ footer h4{font-size:13px;margin-bottom:17px}
 }
 </style>
 </head>
-<body>
 
+<body>
 <header>
  <div class="container nav">
   <a class="brand" href="index.html" aria-label="NEXO Home">
@@ -368,6 +387,7 @@ footer h4{font-size:13px;margin-bottom:17px}
  </div>
 </section>
 
+<!-- SELECTED PACKAGES -->
 <section class="section section-soft" id="packages">
  <div class="container">
   <div class="section-head reveal">
@@ -375,40 +395,169 @@ footer h4{font-size:13px;margin-bottom:17px}
    <h2>Choose the right starting point.</h2>
    <p>Explore our service packages and tell us what your business needs. We’ll help you take the next step.</p>
   </div>
-  <div class="pricing">
-   <article class="price-card reveal">
-    <h3>Website Design</h3>
-    <p class="desc">Build a professional online presence.</p>
-    <div class="price">₹2,999 <small>starting</small></div>
-    <ul class="price-list">
-     <li>Responsive website design</li>
-     <li>Business-focused layout</li>
-     <li>Contact and enquiry options</li>
-    </ul>
-    <a class="btn" href="inquiry.html?service=Website%20Design&package=Starter%20Website&price=2999">Enquire Now ↗</a>
-   </article>
-   <article class="price-card featured reveal delay-1">
-    <h3>Logo & Branding</h3>
-    <p class="desc">Create a memorable brand identity.</p>
-    <div class="price">₹299 <small>starting</small></div>
-    <ul class="price-list">
-     <li>Custom logo design</li>
-     <li>Professional brand look</li>
-     <li>Brand-focused concepts</li>
-    </ul>
-    <a class="btn" href="inquiry.html?service=Logo%20%26%20Branding&package=Basic%20Logo&price=299">Enquire Now ↗</a>
-   </article>
-   <article class="price-card reveal delay-2">
-    <h3>Creative Design</h3>
-    <p class="desc">Make your brand stand out online.</p>
-    <div class="price">₹499 <small>starting</small></div>
-    <ul class="price-list">
-     <li>Social media creatives</li>
-     <li>Promotional graphics</li>
-     <li>Custom design options</li>
-    </ul>
-    <a class="btn" href="inquiry.html?service=Creative%20Design&package=Social%20Starter&price=499">Enquire Now ↗</a>
-   </article>
+
+  <div class="package-groups">
+
+   <!-- WEBSITE DESIGN -->
+   <div class="reveal">
+    <div class="package-group-title">
+     <h3>Website Design</h3>
+     <span>01 / Digital Presence</span>
+    </div>
+    <div class="pricing">
+     <article class="price-card">
+      <span class="package-badge">Essential</span>
+      <h3>Basic Website</h3>
+      <p class="desc">A clean starting point for your business online.</p>
+      <div class="price">₹2,999</div>
+      <ul class="price-list">
+       <li>Single-page website</li>
+       <li>Mobile-responsive layout</li>
+       <li>Business information section</li>
+       <li>Contact / WhatsApp button</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Website%20Design&package=Basic%20Website&price=2999">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card featured">
+      <span class="package-badge">Most Popular</span>
+      <h3>Professional Website</h3>
+      <p class="desc">A complete business website with a polished look.</p>
+      <div class="price">₹5,999</div>
+      <ul class="price-list">
+       <li>Up to 5 website pages</li>
+       <li>Responsive design</li>
+       <li>Services and about sections</li>
+       <li>Contact and WhatsApp integration</li>
+       <li>Enquiry form</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Website%20Design&package=Professional%20Website&price=5999">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card">
+      <span class="package-badge">Premium</span>
+      <h3>Premium Website</h3>
+      <p class="desc">An advanced digital experience for growing brands.</p>
+      <div class="price">₹9,999</div>
+      <ul class="price-list">
+       <li>Up to 8 website pages</li>
+       <li>Premium custom design</li>
+       <li>Advanced sections and layout</li>
+       <li>WhatsApp and enquiry integration</li>
+       <li>Enhanced user experience</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Website%20Design&package=Premium%20Website&price=9999">Enquire Now ↗</a>
+     </article>
+    </div>
+   </div>
+
+   <!-- LOGO AND BRANDING -->
+   <div class="reveal">
+    <div class="package-group-title">
+     <h3>Logo & Branding</h3>
+     <span>02 / Brand Identity</span>
+    </div>
+    <div class="pricing">
+     <article class="price-card">
+      <span class="package-badge">Essential</span>
+      <h3>Essential Logo</h3>
+      <p class="desc">A simple text-based logo to get your brand started.</p>
+      <div class="price">₹99</div>
+      <ul class="price-list">
+       <li>Basic text-based logo</li>
+       <li>One design concept</li>
+       <li>JPG / PNG file</li>
+       <li>Digital delivery</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Logo%20%26%20Branding&package=Essential%20Logo&price=99">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card featured">
+      <span class="package-badge">Most Popular</span>
+      <h3>Professional Logo</h3>
+      <p class="desc">A distinctive logo with a professional finish.</p>
+      <div class="price">₹499</div>
+      <ul class="price-list">
+       <li>Two logo concepts</li>
+       <li>Two revision rounds</li>
+       <li>High-quality PNG / JPG</li>
+       <li>Transparent background</li>
+       <li>Professional presentation</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Logo%20%26%20Branding&package=Professional%20Logo&price=499">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card">
+      <span class="package-badge">Complete Identity</span>
+      <h3>Complete Brand Kit</h3>
+      <p class="desc">A complete visual identity for your growing brand.</p>
+      <div class="price">₹999</div>
+      <ul class="price-list">
+       <li>Professional logo design</li>
+       <li>Brand color palette</li>
+       <li>Typography selection</li>
+       <li>Business card design</li>
+       <li>Social media profile kit</li>
+       <li>High-quality logo files</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Logo%20%26%20Branding&package=Complete%20Brand%20Kit&price=999">Enquire Now ↗</a>
+     </article>
+    </div>
+   </div>
+
+   <!-- CREATIVE DESIGN -->
+   <div class="reveal">
+    <div class="package-group-title">
+     <h3>Creative Design</h3>
+     <span>03 / Visual Content</span>
+    </div>
+    <div class="pricing">
+     <article class="price-card">
+      <span class="package-badge">Essential</span>
+      <h3>Essential Creative</h3>
+      <p class="desc">A single creative design for your brand.</p>
+      <div class="price">₹199</div>
+      <ul class="price-list">
+       <li>One creative design</li>
+       <li>Custom layout</li>
+       <li>High-quality JPG / PNG</li>
+       <li>Social media ready format</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Creative%20Design&package=Essential%20Creative&price=199">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card featured">
+      <span class="package-badge">Most Popular</span>
+      <h3>Professional Creative</h3>
+      <p class="desc">More creative options for consistent brand presence.</p>
+      <div class="price">₹499</div>
+      <ul class="price-list">
+       <li>Three creative designs</li>
+       <li>Consistent visual style</li>
+       <li>High-quality JPG / PNG</li>
+       <li>Social media ready formats</li>
+       <li>Two revision rounds</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Creative%20Design&package=Professional%20Creative&price=499">Enquire Now ↗</a>
+     </article>
+
+     <article class="price-card">
+      <span class="package-badge">Premium</span>
+      <h3>Premium Creative</h3>
+      <p class="desc">A complete set of creative designs for your campaign.</p>
+      <div class="price">₹999</div>
+      <ul class="price-list">
+       <li>Six creative designs</li>
+       <li>Consistent brand styling</li>
+       <li>High-quality JPG / PNG</li>
+       <li>Social media ready formats</li>
+       <li>Three revision rounds</li>
+      </ul>
+      <a class="btn" href="inquiry.html?service=Creative%20Design&package=Premium%20Creative&price=999">Enquire Now ↗</a>
+     </article>
+    </div>
+   </div>
+
   </div>
  </div>
 </section>
