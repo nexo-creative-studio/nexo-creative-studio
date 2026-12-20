@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -213,45 +212,45 @@ designs, YouTube thumbnails, banners and promotional creatives.
 
 <article class="package">
 <small>Starter</small>
-<h3>Social Starter</h3>
-<div class="price">₹499</div>
+<h3>Starter Creative</h3>
+<div class="price">₹199</div>
 <ul>
 <li>Social Media Creatives</li>
 <li>Clean Visual Design</li>
 <li>Brand-focused Graphics</li>
 <li>Digital Delivery</li>
 </ul>
-<button class="btn primary" onclick="inquire('Social Starter','₹499')">Choose Package →</button>
+<button class="btn primary" onclick="inquire('Starter Creative')">Choose Package →</button>
 </article>
 
 <article class="package featured">
 <small>Most Popular</small>
-<h3>Business Creative</h3>
-<div class="price">₹999</div>
+<h3>Professional Creative</h3>
+<div class="price">₹499</div>
 <ul>
 <li>Business Social Creatives</li>
 <li>Promotional Designs</li>
 <li>Consistent Visual Style</li>
 <li>Digital Delivery</li>
 </ul>
-<button class="btn primary" onclick="inquire('Business Creative','₹999')">Choose Package →</button>
+<button class="btn primary" onclick="inquire('Professional Creative')">Choose Package →</button>
 </article>
 
 <article class="package">
-<small>Custom</small>
-<h3>Custom Creative</h3>
-<div class="price">Custom Quote</div>
+<small>Premium</small>
+<h3>Brand Creative Pack</h3>
+<div class="price">₹999</div>
 <ul>
 <li>YouTube Thumbnails</li>
 <li>Promotional Banners</li>
 <li>Custom Graphic Designs</li>
-<li>Requirements-based Pricing</li>
+<li>Brand-focused Visuals</li>
 </ul>
-<button class="btn primary" onclick="inquire('Custom Creative','Custom Quote')">Choose Package →</button>
+<button class="btn primary" onclick="inquire('Brand Creative Pack')">Choose Package →</button>
 </article>
 
 </div>
-<p class="desc">Prices are starting prices. Final deliverables and pricing will be confirmed after discussing your requirements.</p>
+<p class="desc">Choose your package and share your requirements. Our team will discuss the project details with you.</p>
 </div>
 </section>
 
@@ -298,11 +297,10 @@ designs, YouTube thumbnails, banners and promotional creatives.
 </footer>
 
 <script>
-function inquire(packageName,price){
+function inquire(packageName){
 const params=new URLSearchParams({
 service:"Creative Design",
-package:packageName,
-price:price
+package:packageName
 });
 window.location.href="inquiry.html?"+params.toString();
 }
