@@ -4,314 +4,419 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
-
+<meta name="theme-color" content="#101B35">
+<meta name="description" content="NEXO Creative Design Studio creates premium websites, professional logos, branding and creative designs for growing businesses.">
 <title>NEXO — Creative Design Studio</title>
-<meta name="description" content="NEXO creates premium websites, professional logos, brand identities and creative designs for ambitious businesses.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --navy:#101b35;
-  --blue:#2449a5;
-  --orange:#f28b38;
-  --text:#182238;
-  --muted:#697386;
-  --light:#f6f8fc;
-  --white:#ffffff;
-  --border:#e8ebf1;
+:root{
+ --navy:#101B35;
+ --navy2:#172747;
+ --blue:#3157B7;
+ --blue2:#426BD0;
+ --orange:#F19A52;
+ --white:#FFFFFF;
+ --bg:#F7F8FC;
+ --text:#1A2540;
+ --muted:#758096;
+ --line:#E8EBF2;
+ --green:#20B96B;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{
-  font-family:'DM Sans',sans-serif;
-  color:var(--text);
-  background:#fff;
-  line-height:1.6;
+ font-family:'DM Sans',sans-serif;
+ color:var(--text);
+ background:var(--white);
+ line-height:1.65;
+ overflow-x:hidden;
 }
 a{text-decoration:none;color:inherit}
 button,input,select,textarea{font:inherit}
 .container{width:min(1160px,90%);margin:auto}
+img{max-width:100%}
+
 header{
-  height:78px;
-  display:flex;
-  align-items:center;
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(255,255,255,.94);
-  backdrop-filter:blur(16px);
-  border-bottom:1px solid rgba(230,233,240,.8);
+ position:sticky;top:0;z-index:1000;
+ background:rgba(255,255,255,.95);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid var(--line);
 }
 .nav{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+ height:78px;display:flex;
+ justify-content:space-between;align-items:center;
 }
-.logo{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  font-family:Manrope,sans-serif;
-  font-size:25px;
-  font-weight:800;
-  letter-spacing:-1.5px;
+.logo{display:flex;align-items:center}
+.logo img{
+ width:155px;height:54px;
+ object-fit:contain;object-position:left center;
+ display:block;
 }
-.logo img{width:42px;height:42px;object-fit:contain}
-.logo span{color:var(--blue)}
-.nav-links{display:flex;align-items:center;gap:32px}
-.nav-links a{font-size:13px;font-weight:600;color:#48536a}
-.nav-links a:hover{color:var(--blue)}
+.nav-links{
+ display:flex;align-items:center;gap:29px;
+}
+.nav-links>a:not(.btn){
+ font-size:13px;font-weight:600;color:#536078;
+ transition:.25s;
+}
+.nav-links>a:hover{color:var(--blue)}
 .btn{
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  gap:9px;
-  padding:14px 23px;
-  border-radius:7px;
-  background:var(--blue);
-  color:white;
-  font-weight:700;
-  font-size:13px;
-  border:1px solid var(--blue);
-  cursor:pointer;
-  transition:.25s;
+ display:inline-flex;align-items:center;justify-content:center;
+ gap:9px;padding:13px 22px;
+ border-radius:7px;border:1px solid var(--blue);
+ background:var(--blue);color:#fff;
+ font-size:13px;font-weight:700;
+ cursor:pointer;transition:.25s;
 }
-.btn:hover{background:var(--navy);transform:translateY(-2px)}
-.btn-outline{background:white;color:var(--navy);border-color:#dce1eb}
-.btn-outline:hover{color:white}
-.menu-btn{display:none;background:none;border:0;font-size:25px}
+.btn:hover{
+ background:var(--navy);border-color:var(--navy);
+ transform:translateY(-2px);
+}
+.btn-light{
+ background:white;color:var(--navy);
+ border-color:#DCE2EE;
+}
+.btn-light:hover{color:white}
+.menu-btn{
+ display:none;border:0;background:none;
+ color:var(--navy);font-size:26px;cursor:pointer;
+}
+
 .hero{
-  padding:100px 0 90px;
-  background:
-    radial-gradient(circle at 85% 20%,#eaf0ff 0,transparent 32%),
-    linear-gradient(135deg,#fff 50%,#f8faff);
-  overflow:hidden;
+ padding:95px 0 90px;
+ background:
+ radial-gradient(ellipse at 88% 15%,#E7EDFF 0,transparent 34%),
+ radial-gradient(ellipse at 4% 95%,#FFF0E4 0,transparent 28%),
+ #fff;
 }
 .hero-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:65px;
-  align-items:center;
+ display:grid;grid-template-columns:1.05fr .95fr;
+ align-items:center;gap:65px;
 }
 .eyebrow{
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  color:var(--blue);
-  background:#edf2ff;
-  border-radius:30px;
-  padding:8px 14px;
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.1px;
-  text-transform:uppercase;
+ display:inline-flex;align-items:center;gap:9px;
+ background:#EDF1FC;color:var(--blue);
+ border-radius:30px;padding:8px 14px;
+ font-size:10px;font-weight:800;
+ letter-spacing:1.5px;text-transform:uppercase;
 }
-.dot{width:7px;height:7px;background:var(--orange);border-radius:50%}
-h1{
-  font-family:Manrope,sans-serif;
-  font-size:clamp(42px,5.5vw,68px);
-  line-height:1.12;
-  letter-spacing:-3.5px;
-  margin:25px 0 20px;
-  color:var(--navy);
+.eyebrow span{
+ width:7px;height:7px;background:var(--orange);
+ border-radius:50%;
 }
-h1 span{color:var(--blue)}
-.hero-text{font-size:16px;color:var(--muted);max-width:510px;line-height:1.9}
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
-.hero-note{font-size:12px;color:#8a93a3;margin-top:25px}
-.hero-visual{
-  min-height:400px;
-  position:relative;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+.hero h1{
+ font:800 clamp(43px,5.5vw,69px)/1.12 Manrope,sans-serif;
+ letter-spacing:-3.5px;color:var(--navy);
+ margin:25px 0 20px;
 }
-.visual-card{
-  width:90%;
-  background:#fff;
-  padding:27px;
-  border:1px solid #e8ecf5;
-  border-radius:17px;
-  box-shadow:0 25px 75px rgba(23,42,91,.12);
-  transform:rotate(-2deg);
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-description{
+ max-width:500px;color:var(--muted);
+ font-size:15px;line-height:1.9;
 }
-.visual-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
-.visual-brand{font-weight:800;font-size:16px;color:var(--navy)}
-.visual-dots{color:#aeb6c6;letter-spacing:4px}
-.visual-banner{
-  background:linear-gradient(130deg,#13264c,#3159b6);
-  border-radius:12px;
-  color:white;
-  padding:30px 25px;
-  min-height:175px;
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.hero-meta{
+ display:flex;gap:23px;flex-wrap:wrap;
+ margin-top:27px;font-size:11px;color:#788399;
 }
-.visual-banner small{color:#cbd7ff;font-size:10px;letter-spacing:2px}
-.visual-banner h3{font:800 27px Manrope;margin:12px 0}
-.visual-banner p{font-size:11px;color:#d9e1f9}
-.visual-bottom{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:17px}
-.visual-mini{background:#f5f7fb;padding:15px;border-radius:9px}
-.visual-mini strong{display:block;font-size:13px}
-.visual-mini span{font-size:10px;color:#7c8799}
-.floating-tag{
-  position:absolute;
-  right:-2px;
-  bottom:28px;
-  background:white;
-  padding:15px 19px;
-  border-radius:10px;
-  box-shadow:0 12px 35px #182b521a;
-  font-size:12px;
-  font-weight:700;
+.hero-meta span:before{content:"✓";color:var(--blue);font-weight:800;margin-right:7px}
+
+.hero-art{
+ min-height:410px;position:relative;
+ display:flex;align-items:center;justify-content:center;
 }
-.floating-tag span{color:var(--orange)}
+.art-window{
+ width:94%;background:white;
+ border:1px solid #E7EAF2;border-radius:16px;
+ padding:23px;
+ box-shadow:0 30px 80px rgba(25,43,84,.13);
+ transform:rotate(-1.5deg);
+}
+.art-header{
+ display:flex;align-items:center;justify-content:space-between;
+ padding-bottom:17px;
+}
+.art-logo{font:800 15px Manrope;color:var(--navy)}
+.art-label{font-size:9px;color:#929CAF;letter-spacing:1px}
+.art-main{
+ background:linear-gradient(135deg,#111E3B,#3157B7);
+ padding:34px 27px;border-radius:11px;color:white;
+ min-height:195px;
+}
+.art-main small{font-size:9px;letter-spacing:2px;color:#C8D5FF}
+.art-main h2{font:800 31px/1.2 Manrope;margin:13px 0}
+.art-main p{font-size:11px;color:#DCE4FF}
+.art-bottom{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
+.art-mini{background:#F5F7FB;padding:15px;border-radius:8px}
+.art-mini strong{display:block;font-size:12px;color:var(--navy)}
+.art-mini span{font-size:10px;color:var(--muted)}
+.art-float{
+ position:absolute;right:-8px;bottom:30px;
+ background:white;padding:14px 18px;
+ border-radius:9px;box-shadow:0 12px 35px #1a2b4b20;
+ font-size:11px;font-weight:800;color:var(--navy);
+}
+.art-float span{color:var(--orange)}
+
+.trust-strip{
+ border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);
+ padding:21px 0;background:#fff;
+}
+.trust-inner{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:15px;flex-wrap:wrap;
+}
+.trust-inner span{
+ color:#778198;font-size:11px;font-weight:700;
+}
+.trust-inner strong{
+ color:var(--navy);font:800 13px Manrope;
+}
+
 section{padding:85px 0}
-.section-head{text-align:center;max-width:650px;margin:0 auto 45px}
-.kicker{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:2px;text-transform:uppercase}
-.section-head h2{
-  font:800 clamp(29px,4vw,42px) Manrope;
-  letter-spacing:-1.5px;
-  color:var(--navy);
-  margin:12px 0;
+.section-head{
+ max-width:680px;text-align:center;
+ margin:0 auto 43px;
 }
-.section-head p{color:var(--muted);font-size:14px}
-.services{background:var(--light)}
+.kicker{
+ color:var(--blue);font-size:10px;
+ letter-spacing:2px;font-weight:800;text-transform:uppercase;
+}
+.section-head h2{
+ font:800 clamp(29px,4vw,43px)/1.2 Manrope;
+ letter-spacing:-1.7px;color:var(--navy);
+ margin:12px 0;
+}
+.section-head p{font-size:13px;color:var(--muted)}
+
+.services{background:var(--bg)}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .service-card{
-  background:#fff;
-  padding:30px 26px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  transition:.3s;
+ padding:29px 25px;background:white;
+ border:1px solid var(--line);border-radius:12px;
+ transition:.3s;
 }
-.service-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #1c31500d}
+.service-card:hover{
+ transform:translateY(-6px);
+ box-shadow:0 20px 45px rgba(22,40,80,.08);
+ border-color:#D7DFF3;
+}
 .service-icon{
-  width:48px;height:48px;
-  display:grid;place-items:center;
-  background:#edf2ff;border-radius:10px;
-  font-size:22px;margin-bottom:22px;
+ width:48px;height:48px;display:grid;place-items:center;
+ background:#EDF1FC;color:var(--blue);
+ font-size:22px;border-radius:10px;margin-bottom:21px;
 }
-.service-card h3{font:700 19px Manrope;color:var(--navy);margin-bottom:10px}
-.service-card p{font-size:13px;color:var(--muted);min-height:65px}
-.service-card a{display:inline-block;margin-top:20px;color:var(--blue);font-size:12px;font-weight:800}
+.service-card h3{
+ font:700 18px Manrope;color:var(--navy);
+ margin-bottom:10px;
+}
+.service-card p{font-size:12px;color:var(--muted);min-height:65px}
+.service-card a{
+ display:inline-block;margin-top:19px;
+ font-size:11px;color:var(--blue);font-weight:800;
+}
+.service-card a:hover{color:var(--orange)}
+
 .pricing{background:#fff}
 .price-tabs{
-  display:flex;justify-content:center;gap:10px;
-  flex-wrap:wrap;margin-bottom:35px;
+ display:flex;justify-content:center;gap:10px;
+ flex-wrap:wrap;margin-bottom:42px;
 }
 .price-tabs a{
-  padding:10px 18px;border:1px solid var(--border);
-  border-radius:30px;font-size:12px;font-weight:700;
+ border:1px solid var(--line);border-radius:30px;
+ padding:9px 17px;font-size:11px;font-weight:700;
+ transition:.2s;
 }
 .price-tabs a:hover{background:var(--navy);color:white}
-.price-group{margin-bottom:48px;scroll-margin-top:100px}
-.price-group h3{font:800 22px Manrope;color:var(--navy);margin-bottom:18px}
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price-group{margin-bottom:48px}
+.price-group h3{
+ font:800 21px Manrope;color:var(--navy);
+ margin-bottom:18px;
+}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 .price-card{
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:26px;
-  position:relative;
-  background:#fff;
+ position:relative;padding:25px;
+ border:1px solid var(--line);border-radius:12px;
+ background:#fff;transition:.3s;
 }
-.price-card.featured{border:1.5px solid var(--blue);box-shadow:0 15px 40px #2449a510}
+.price-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #17274710}
+.price-card.featured{border:1.5px solid var(--blue);background:#FCFDFF}
 .popular{
-  position:absolute;right:15px;top:15px;
-  font-size:9px;color:var(--blue);font-weight:800;
-  background:#edf2ff;padding:5px 9px;border-radius:20px;
+ position:absolute;right:14px;top:14px;
+ background:#EDF1FC;color:var(--blue);
+ font-size:9px;font-weight:800;padding:5px 9px;
+ border-radius:20px;
 }
-.price-card h4{font-size:16px;color:var(--navy);margin-bottom:8px}
-.price{font:800 30px Manrope;color:var(--navy);margin:15px 0}
-.price small{font-size:11px;color:#8b93a2;font-weight:500}
-.price-card ul{list-style:none;margin:17px 0 23px}
-.price-card li{font-size:12px;color:#606c80;padding:7px 0}
-.price-card li:before{content:"✓";color:#2d9a71;font-weight:800;margin-right:9px}
-.price-card .btn{width:100%;padding:12px}
-.custom-price{font-size:23px;font-weight:800;color:var(--navy);margin:20px 0}
-.why{background:var(--navy);color:white}
+.price-card h4{font-size:15px;font-weight:800;color:var(--navy)}
+.price{
+ font:800 29px Manrope;color:var(--navy);
+ margin:14px 0 4px;
+}
+.price small{font:500 10px 'DM Sans';color:#8A93A4}
+.price-card ul{list-style:none;margin:17px 0 22px}
+.price-card li{
+ font-size:11px;color:#667187;padding:6px 0;
+}
+.price-card li:before{
+ content:"✓";font-weight:800;color:#26996B;margin-right:9px;
+}
+.price-card .btn{width:100%;padding:11px}
+.custom-price{font:800 22px Manrope;color:var(--navy);margin:20px 0}
+
+.why{
+ background:var(--navy);color:white;
+ position:relative;overflow:hidden;
+}
+.why:before{
+ content:"";position:absolute;width:360px;height:360px;
+ border:1px solid #ffffff10;border-radius:50%;
+ right:-100px;top:-170px;
+}
 .why .section-head h2{color:white}
-.why .section-head p{color:#b8c3d9}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
-.why-item{border-left:2px solid var(--orange);padding:8px 0 8px 18px}
-.why-item h3{font-size:15px;margin-bottom:8px}
-.why-item p{font-size:12px;color:#b8c3d9;line-height:1.8}
+.why .section-head p{color:#BAC5DB}
+.why .kicker{color:#A9BCFF}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.why-item{padding:10px 0 10px 17px;border-left:2px solid var(--orange)}
+.why-item h3{font-size:14px;margin-bottom:8px}
+.why-item p{font-size:11px;color:#B9C4D9;line-height:1.8}
+
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.process-item{padding:20px 5px}
-.process-number{font:800 34px Manrope;color:#dce5fa;margin-bottom:15px}
-.process-item h3{font-size:15px;color:var(--navy);margin-bottom:8px}
-.process-item p{font-size:12px;color:var(--muted)}
-.contact{background:#f6f8fc}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
-.contact-copy h2{font:800 37px Manrope;color:var(--navy);line-height:1.2;margin:15px 0}
-.contact-copy p{font-size:14px;color:var(--muted);margin-bottom:25px}
-.contact-detail{font-size:13px;margin:14px 0;color:#47536a}
-.form-box{background:white;border:1px solid var(--border);border-radius:13px;padding:30px}
-.form-box h3{font:800 21px Manrope;color:var(--navy);margin-bottom:22px}
+.process-item{padding:18px 5px}
+.process-number{
+ font:800 34px Manrope;color:#DCE5F8;margin-bottom:14px;
+}
+.process-item h3{font-size:14px;color:var(--navy);margin-bottom:7px}
+.process-item p{font-size:11px;color:var(--muted)}
+
+.faq{background:var(--bg)}
+.faq-list{max-width:800px;margin:auto}
+.faq-item{
+ background:#fff;border:1px solid var(--line);
+ border-radius:9px;margin-bottom:12px;padding:18px 20px;
+}
+.faq-item summary{
+ cursor:pointer;list-style:none;
+ font-size:13px;font-weight:700;color:var(--navy);
+}
+.faq-item summary:after{content:"+";float:right;color:var(--blue);font-size:18px}
+.faq-item[open] summary:after{content:"−"}
+.faq-item p{font-size:12px;color:var(--muted);margin-top:12px}
+
+.contact{background:#F1F4FA}
+.contact-grid{
+ display:grid;grid-template-columns:.8fr 1.2fr;
+ gap:55px;align-items:start;
+}
+.contact-copy h2{
+ font:800 38px/1.2 Manrope;
+ letter-spacing:-1.5px;color:var(--navy);
+ margin:15px 0;
+}
+.contact-copy p{font-size:13px;color:var(--muted);margin-bottom:23px}
+.contact-detail{font-size:12px;color:#4F5C73;margin:13px 0}
+.contact-detail b{color:var(--blue)}
+.form-box{
+ background:#fff;border:1px solid var(--line);
+ border-radius:13px;padding:28px;
+ box-shadow:0 12px 40px #14274708;
+}
+.form-box h3{font:800 20px Manrope;color:var(--navy);margin-bottom:22px}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.field{display:flex;flex-direction:column;gap:7px}
+.field{display:flex;flex-direction:column;gap:6px}
 .field.full{grid-column:1/-1}
-.field label{font-size:11px;font-weight:700;color:#566176}
+.field label{font-size:10px;font-weight:800;color:#58647A}
 .field input,.field select,.field textarea{
-  width:100%;border:1px solid #e2e6ee;border-radius:6px;
-  padding:12px;font-size:12px;outline:none;background:white;
+ width:100%;border:1px solid #E1E5ED;
+ border-radius:6px;padding:12px;
+ font-size:12px;color:var(--text);
+ outline:none;background:white;
 }
 .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}
-.field textarea{min-height:95px;resize:vertical}
+.field textarea{min-height:90px;resize:vertical}
 .form-box button{width:100%;margin-top:18px}
-.form-note{font-size:10px;color:#9098a7;margin-top:12px;text-align:center}
-footer{background:#0c1529;color:white;padding:42px 0 22px}
-.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:30px}
-.footer-brand{font:800 24px Manrope}
-.footer-brand span{color:#91aaff}
-.footer-top p{font-size:12px;color:#aab5cb;margin-top:5px}
-.footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:#c7d0e2}
-.copyright{border-top:1px solid #26334c;padding-top:20px;font-size:10px;color:#8f9bb2}
-.whatsapp{
-  position:fixed;right:20px;bottom:20px;z-index:90;
-  width:52px;height:52px;border-radius:50%;
-  background:#20b96b;color:white;display:grid;place-items:center;
-  font-size:23px;box-shadow:0 8px 25px #20b96b55;
+.form-note{text-align:center;font-size:10px;color:#8B94A4;margin-top:11px}
+
+footer{background:#0B1428;color:white;padding:43px 0 22px}
+.footer-top{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:25px;padding-bottom:28px;
 }
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.footer-brand img{width:145px;height:48px;object-fit:contain;object-position:left}
+.footer-brand p{font-size:11px;color:#AAB5CA;margin-top:7px}
+.footer-links{display:flex;gap:21px;flex-wrap:wrap}
+.footer-links a{font-size:11px;color:#C5CEE0}
+.footer-links a:hover{color:var(--orange)}
+.copyright{
+ border-top:1px solid #26344D;padding-top:19px;
+ font-size:10px;color:#8F9CB4;
+ display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+
+.whatsapp{
+ position:fixed;right:19px;bottom:20px;z-index:900;
+ width:51px;height:51px;border-radius:50%;
+ display:grid;place-items:center;
+ color:white;background:var(--green);
+ font-size:23px;box-shadow:0 8px 25px #20b96b50;
+ transition:.25s;
+}
+.whatsapp:hover{transform:scale(1.08)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:.7s ease}
 .reveal.show{opacity:1;transform:translateY(0)}
+
 @media(max-width:850px){
-  .nav-links{gap:15px}
-  .hero-grid{gap:25px}
-  .why-grid{grid-template-columns:1fr 1fr}
+ .nav-links{gap:15px}
+ .hero-grid{gap:30px}
+ .why-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:650px){
-  header{height:68px}
-  .logo{font-size:22px}
-  .logo img{width:36px;height:36px}
-  .menu-btn{display:block}
-  .nav-links{
-    display:none;position:absolute;top:68px;left:0;width:100%;
-    background:white;padding:22px 5%;border-bottom:1px solid var(--border);
-    flex-direction:column;align-items:stretch;gap:18px;
-  }
-  .nav-links.open{display:flex}
-  .nav-links .btn{text-align:center}
-  .hero{padding:65px 0 55px}
-  .hero-grid{grid-template-columns:1fr}
-  h1{letter-spacing:-2px;font-size:45px}
-  .hero-text{font-size:14px}
-  .hero-visual{min-height:330px;margin-top:10px}
-  section{padding:65px 0}
-  .service-grid,.price-grid{grid-template-columns:1fr}
-  .service-card p{min-height:0}
-  .why-grid{grid-template-columns:1fr 1fr;gap:22px}
-  .process-grid{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr;gap:30px}
-  .contact-copy h2{font-size:32px}
-  .form-box{padding:22px 17px}
-  .form-grid{grid-template-columns:1fr}
-  .field.full{grid-column:auto}
-  .footer-top{align-items:flex-start;flex-direction:column}
-  .floating-tag{right:0;bottom:10px}
+ .nav{height:69px}
+ .logo img{width:130px;height:46px}
+ .menu-btn{display:block}
+ .nav-links{
+  display:none;position:absolute;top:69px;left:0;width:100%;
+  padding:22px 5%;background:white;
+  flex-direction:column;align-items:stretch;gap:18px;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 12px 20px #1528490a;
+ }
+ .nav-links.open{display:flex}
+ .nav-links .btn{text-align:center}
+ .hero{padding:62px 0 48px}
+ .hero-grid{grid-template-columns:1fr;gap:20px}
+ .hero h1{font-size:46px;letter-spacing:-2.3px}
+ .hero-description{font-size:13px}
+ .hero-art{min-height:330px}
+ .art-window{width:96%;padding:16px}
+ .art-main{padding:27px 20px}
+ .art-main h2{font-size:27px}
+ .trust-inner{justify-content:center;text-align:center;gap:12px 22px}
+ section{padding:65px 0}
+ .section-head{margin-bottom:32px}
+ .section-head h2{font-size:31px}
+ .service-grid,.price-grid{grid-template-columns:1fr}
+ .service-card p{min-height:0}
+ .why-grid{grid-template-columns:1fr 1fr;gap:20px}
+ .process-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .contact-grid{grid-template-columns:1fr;gap:30px}
+ .contact-copy h2{font-size:33px}
+ .form-box{padding:21px 16px}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .footer-top{flex-direction:column;align-items:flex-start}
+ .footer-links{gap:15px}
+ .copyright{line-height:1.8}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+ .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -319,415 +424,454 @@ footer{background:#0c1529;color:white;padding:42px 0 22px}
 <body>
 
 <header>
-  <div class="container nav">
-    <a href="#home" class="logo">
-      <img src="logo.png" alt="NEXO" onerror="this.style.display='none'">
-      NEXO<span>.</span>
-    </a>
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" onclick="closeMenu()">Home</a>
-      <a href="#services" onclick="closeMenu()">Services</a>
-      <a href="#pricing" onclick="closeMenu()">Packages</a>
-      <a href="#about" onclick="closeMenu()">Why NEXO</a>
-      <a href="#contact" class="btn" onclick="closeMenu()">Let's Talk ↗</a>
-    </nav>
-  </div>
+ <div class="container nav">
+  <a class="logo" href="#home" aria-label="NEXO Home">
+   <img src="./logo.png" alt="NEXO Creative Design Studio">
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#services">Services</a>
+   <a href="#pricing">Packages</a>
+   <a href="#about">About</a>
+   <a href="#faq">FAQ</a>
+   <a href="#contact" class="btn">Let's Talk ↗</a>
+  </nav>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <div class="eyebrow"><span class="dot"></span> Creative Digital Studio</div>
-      <h1>Build a Brand.<br>Build Your <span>Future.</span></h1>
-      <p class="hero-text">
-        We design professional websites and memorable brand identities
-        that help businesses look better, connect with customers and grow online.
-      </p>
-      <div class="hero-actions">
-        <a href="#pricing" class="btn">Explore Our Packages ↗</a>
-        <a href="#services" class="btn btn-outline">Our Services</a>
-      </div>
-      <p class="hero-note">Website Design · Branding · Creative Solutions</p>
-    </div>
-
-    <div class="hero-visual reveal">
-      <div class="visual-card">
-        <div class="visual-top">
-          <div class="visual-brand">NEXO STUDIO</div>
-          <div class="visual-dots">•••</div>
-        </div>
-        <div class="visual-banner">
-          <small>YOUR DIGITAL PRESENCE</small>
-          <h3>Make It<br>Remarkable.</h3>
-          <p>Thoughtful design. Powerful first impressions.</p>
-        </div>
-        <div class="visual-bottom">
-          <div class="visual-mini">
-            <strong>Web Design</strong>
-            <span>Modern & responsive</span>
-          </div>
-          <div class="visual-mini">
-            <strong>Brand Identity</strong>
-            <span>Distinctive & memorable</span>
-          </div>
-        </div>
-      </div>
-      <div class="floating-tag"><span>✦</span> Ideas into impact</div>
-    </div>
+ <div class="container hero-grid">
+  <div class="reveal">
+   <div class="eyebrow"><span></span> Creative Digital Studio</div>
+   <h1>Design Your<br>Brand's <em>Next.</em></h1>
+   <p class="hero-description">
+    We create professional websites, distinctive logos and meaningful
+    brand experiences that help businesses build a stronger digital presence.
+   </p>
+   <div class="hero-actions">
+    <a href="#pricing" class="btn">Explore Packages ↗</a>
+    <a href="#services" class="btn btn-light">Discover Services</a>
+   </div>
+   <div class="hero-meta">
+    <span>Modern Design</span>
+    <span>Mobile Friendly</span>
+    <span>Direct Support</span>
+   </div>
   </div>
+
+  <div class="hero-art reveal">
+   <div class="art-window">
+    <div class="art-header">
+     <div class="art-logo">NEXO STUDIO</div>
+     <div class="art-label">CREATIVE DIGITAL EXPERIENCE</div>
+    </div>
+    <div class="art-main">
+     <small>MAKE YOUR FIRST IMPRESSION COUNT</small>
+     <h2>Ideas into<br>Impact.</h2>
+     <p>Thoughtful design for ambitious businesses.</p>
+    </div>
+    <div class="art-bottom">
+     <div class="art-mini"><strong>Website Design</strong><span>Modern & responsive</span></div>
+     <div class="art-mini"><strong>Brand Identity</strong><span>Distinctive & memorable</span></div>
+    </div>
+   </div>
+   <div class="art-float"><span>✦</span> Built for your next step</div>
+  </div>
+ </div>
 </section>
 
+<div class="trust-strip">
+ <div class="container trust-inner">
+  <span>CREATIVE SOLUTIONS FOR</span>
+  <strong>Startups</strong>
+  <strong>Small Businesses</strong>
+  <strong>Personal Brands</strong>
+  <strong>Growing Companies</strong>
+ </div>
+</div>
+
 <section class="services" id="services">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="kicker">What We Do</div>
-      <h2>Creative Solutions for Growing Businesses</h2>
-      <p>Everything your business needs to build a strong and professional presence.</p>
-    </div>
-    <div class="service-grid">
-      <div class="service-card reveal">
-        <div class="service-icon">⌘</div>
-        <h3>Website Design & Development</h3>
-        <p>Modern, responsive and professional websites designed to turn visitors into customers.</p>
-        <a href="#website-pricing">Explore Website Packages ↗</a>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">✳</div>
-        <h3>Logo Design & Branding</h3>
-        <p>Unique logos and thoughtful brand identities that make your business recognizable.</p>
-        <a href="#logo-pricing">Explore Branding Packages ↗</a>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">▧</div>
-        <h3>Creative Design Services</h3>
-        <p>Eye-catching social media designs, YouTube thumbnails and marketing creatives.</p>
-        <a href="#creative-pricing">Explore Creative Services ↗</a>
-      </div>
-    </div>
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Our Expertise</div>
+   <h2>Everything Your Brand Needs to Stand Out</h2>
+   <p>Creative and digital solutions to help your business make a professional impression.</p>
   </div>
+  <div class="service-grid">
+   <article class="service-card reveal">
+    <div class="service-icon">⌘</div>
+    <h3>Website Design & Development</h3>
+    <p>Beautiful, responsive and professional websites built to showcase your business and connect with customers.</p>
+    <a href="#website-pricing">Explore Website Packages ↗</a>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">✳</div>
+    <h3>Logo Design & Branding</h3>
+    <p>Distinctive logos and cohesive brand identities that give your business a recognizable personality.</p>
+    <a href="#logo-pricing">Explore Branding Packages ↗</a>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">▧</div>
+    <h3>Creative Design Services</h3>
+    <p>Social media creatives, promotional graphics and YouTube thumbnails designed to capture attention.</p>
+    <a href="#creative-pricing">Explore Creative Services ↗</a>
+   </article>
+  </div>
+ </div>
 </section>
 
 <section class="pricing" id="pricing">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="kicker">Simple & Transparent</div>
-      <h2>Choose the Right Package</h2>
-      <p>Professional design solutions with clear starting prices for your business.</p>
-    </div>
-    <div class="price-tabs">
-      <a href="#website-pricing">Website Design</a>
-      <a href="#logo-pricing">Logo & Branding</a>
-      <a href="#creative-pricing">Creative Design</a>
-    </div>
-
-    <div class="price-group" id="website-pricing">
-      <h3>Website Design & Development</h3>
-      <div class="price-grid">
-        <div class="price-card reveal">
-          <h4>Landing Page</h4>
-          <div class="price">₹2,999 <small>/ starting</small></div>
-          <ul>
-            <li>Single-page website</li>
-            <li>Mobile responsive design</li>
-            <li>Contact / WhatsApp button</li>
-            <li>Basic SEO setup</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Website Design','Landing Page','₹2,999')">Get Started ↗</button>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="popular">POPULAR</span>
-          <h4>Business Website</h4>
-          <div class="price">₹5,999 <small>/ starting</small></div>
-          <ul>
-            <li>Up to 5 website sections/pages</li>
-            <li>Professional design</li>
-            <li>Mobile responsive</li>
-            <li>WhatsApp integration</li>
-            <li>Basic SEO setup</li>
-          </ul>
-          <button class="btn" onclick="choosePackage('Website Design','Business Website','₹5,999')">Get Started ↗</button>
-        </div>
-        <div class="price-card reveal">
-          <h4>E-Commerce Website</h4>
-          <div class="price">₹12,999 <small>/ starting</small></div>
-          <ul>
-            <li>Online product showcase</li>
-            <li>Shopping cart setup</li>
-            <li>Responsive design</li>
-            <li>Order enquiry integration</li>
-            <li>Basic store setup</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Website Design','E-Commerce Website','₹12,999')">Get Started ↗</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="price-group" id="logo-pricing">
-      <h3>Logo Design & Branding</h3>
-      <div class="price-grid">
-        <div class="price-card reveal">
-          <h4>Basic Logo</h4>
-          <div class="price">₹299</div>
-          <ul>
-            <li>One logo concept</li>
-            <li>Clean professional design</li>
-            <li>High-resolution file</li>
-            <li>Basic revisions</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Logo Design','Basic Logo','₹299')">Get Started ↗</button>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="popular">POPULAR</span>
-          <h4>Professional Logo</h4>
-          <div class="price">₹799</div>
-          <ul>
-            <li>Custom logo concept</li>
-            <li>Professional visual style</li>
-            <li>High-resolution files</li>
-            <li>Revisions included</li>
-          </ul>
-          <button class="btn" onclick="choosePackage('Logo Design','Professional Logo','₹799')">Get Started ↗</button>
-        </div>
-        <div class="price-card reveal">
-          <h4>Complete Brand Identity</h4>
-          <div class="price">₹1,999</div>
-          <ul>
-            <li>Logo design</li>
-            <li>Brand colour direction</li>
-            <li>Typography selection</li>
-            <li>Brand identity assets</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Branding','Complete Brand Identity','₹1,999')">Get Started ↗</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="price-group" id="creative-pricing">
-      <h3>Creative Design Services</h3>
-      <div class="price-grid">
-        <div class="price-card reveal">
-          <h4>Social Media Design</h4>
-          <div class="custom-price">Custom Quote</div>
-          <ul>
-            <li>Instagram post designs</li>
-            <li>Promotional creatives</li>
-            <li>Brand-focused visuals</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Creative Design','Social Media Design','Custom Quote')">Enquire Now ↗</button>
-        </div>
-        <div class="price-card reveal">
-          <h4>YouTube Thumbnail</h4>
-          <div class="custom-price">Custom Quote</div>
-          <ul>
-            <li>Attractive thumbnail design</li>
-            <li>Custom visual style</li>
-            <li>Channel-focused creatives</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Creative Design','YouTube Thumbnail','Custom Quote')">Enquire Now ↗</button>
-        </div>
-        <div class="price-card reveal">
-          <h4>Marketing Creatives</h4>
-          <div class="custom-price">Custom Quote</div>
-          <ul>
-            <li>Business promotional banners</li>
-            <li>Digital advertisements</li>
-            <li>Custom graphic designs</li>
-          </ul>
-          <button class="btn btn-outline" onclick="choosePackage('Creative Design','Marketing Creatives','Custom Quote')">Enquire Now ↗</button>
-        </div>
-      </div>
-    </div>
-    <p style="text-align:center;color:#8992a2;font-size:11px">
-      * Prices are starting prices. Domain, hosting, paid tools and third-party charges are extra where applicable. Final pricing depends on project requirements.
-    </p>
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Our Packages</div>
+   <h2>Professional Design. Clear Pricing.</h2>
+   <p>Choose a starting package that matches your business needs. We'll discuss the details before work begins.</p>
   </div>
+
+  <div class="price-tabs">
+   <a href="#website-pricing">Website Design</a>
+   <a href="#logo-pricing">Logo & Branding</a>
+   <a href="#creative-pricing">Creative Design</a>
+  </div>
+
+  <div class="price-group" id="website-pricing">
+   <h3>Website Design & Development</h3>
+   <div class="price-grid">
+    <article class="price-card reveal">
+     <h4>Landing Page</h4>
+     <div class="price">₹2,999 <small>starting</small></div>
+     <ul>
+      <li>Single-page website</li>
+      <li>Mobile responsive layout</li>
+      <li>Contact / WhatsApp button</li>
+      <li>Basic SEO setup</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Website Design" data-package="Landing Page" data-price="₹2,999">Choose Package ↗</button>
+    </article>
+    <article class="price-card featured reveal">
+     <span class="popular">POPULAR CHOICE</span>
+     <h4>Business Website</h4>
+     <div class="price">₹5,999 <small>starting</small></div>
+     <ul>
+      <li>Up to 5 pages / sections</li>
+      <li>Professional website design</li>
+      <li>Mobile responsive layout</li>
+      <li>WhatsApp integration</li>
+      <li>Basic SEO setup</li>
+     </ul>
+     <button class="btn package-btn" data-service="Website Design" data-package="Business Website" data-price="₹5,999">Choose Package ↗</button>
+    </article>
+    <article class="price-card reveal">
+     <h4>E-Commerce Website</h4>
+     <div class="price">₹12,999 <small>starting</small></div>
+     <ul>
+      <li>Product showcase</li>
+      <li>Shopping cart setup</li>
+      <li>Responsive design</li>
+      <li>Order enquiry integration</li>
+      <li>Basic store setup</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Website Design" data-package="E-Commerce Website" data-price="₹12,999">Choose Package ↗</button>
+    </article>
+   </div>
+  </div>
+
+  <div class="price-group" id="logo-pricing">
+   <h3>Logo Design & Branding</h3>
+   <div class="price-grid">
+    <article class="price-card reveal">
+     <h4>Basic Logo</h4>
+     <div class="price">₹299</div>
+     <ul>
+      <li>One logo concept</li>
+      <li>Clean professional design</li>
+      <li>High-resolution file</li>
+      <li>Basic revisions</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Logo Design" data-package="Basic Logo" data-price="₹299">Choose Package ↗</button>
+    </article>
+    <article class="price-card featured reveal">
+     <span class="popular">POPULAR CHOICE</span>
+     <h4>Professional Logo</h4>
+     <div class="price">₹799</div>
+     <ul>
+      <li>Custom logo concept</li>
+      <li>Professional visual style</li>
+      <li>High-resolution files</li>
+      <li>Revisions included</li>
+     </ul>
+     <button class="btn package-btn" data-service="Logo Design" data-package="Professional Logo" data-price="₹799">Choose Package ↗</button>
+    </article>
+    <article class="price-card reveal">
+     <h4>Complete Brand Identity</h4>
+     <div class="price">₹1,999</div>
+     <ul>
+      <li>Logo design</li>
+      <li>Brand colour direction</li>
+      <li>Typography selection</li>
+      <li>Brand identity assets</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Branding" data-package="Complete Brand Identity" data-price="₹1,999">Choose Package ↗</button>
+    </article>
+   </div>
+  </div>
+
+  <div class="price-group" id="creative-pricing">
+   <h3>Creative Design Services</h3>
+   <div class="price-grid">
+    <article class="price-card reveal">
+     <h4>Social Media Design</h4>
+     <div class="custom-price">Custom Quote</div>
+     <ul>
+      <li>Instagram post designs</li>
+      <li>Promotional creatives</li>
+      <li>Brand-focused visuals</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Creative Design" data-package="Social Media Design" data-price="Custom Quote">Enquire Now ↗</button>
+    </article>
+    <article class="price-card reveal">
+     <h4>YouTube Thumbnail</h4>
+     <div class="custom-price">Custom Quote</div>
+     <ul>
+      <li>Attractive thumbnail design</li>
+      <li>Custom visual style</li>
+      <li>Channel-focused creative</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Creative Design" data-package="YouTube Thumbnail" data-price="Custom Quote">Enquire Now ↗</button>
+    </article>
+    <article class="price-card reveal">
+     <h4>Marketing Creatives</h4>
+     <div class="custom-price">Custom Quote</div>
+     <ul>
+      <li>Promotional banners</li>
+      <li>Digital advertisements</li>
+      <li>Custom graphic designs</li>
+     </ul>
+     <button class="btn btn-light package-btn" data-service="Creative Design" data-package="Marketing Creatives" data-price="Custom Quote">Enquire Now ↗</button>
+    </article>
+   </div>
+  </div>
+
+  <p style="text-align:center;font-size:10px;color:#8A93A4">
+   * Prices are starting prices. Domain, hosting, paid tools and third-party charges are extra where applicable. Final scope and pricing will be confirmed before the project starts.
+  </p>
+ </div>
 </section>
 
 <section class="why" id="about">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="kicker" style="color:#a9bdff">Why NEXO</div>
-      <h2>Good Design. Clear Communication. Real Focus.</h2>
-      <p>We believe every business deserves a professional digital identity.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-item reveal">
-        <h3>Professional Quality</h3>
-        <p>Carefully designed solutions with attention to detail.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>Mobile-First Approach</h3>
-        <p>Experiences designed to work smoothly across devices.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>Affordable Packages</h3>
-        <p>Clear starting prices for businesses at different stages.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>Direct Communication</h3>
-        <p>Discuss your project directly with our team on WhatsApp.</p>
-      </div>
-    </div>
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Why Choose NEXO</div>
+   <h2>Creative Thinking. Professional Execution.</h2>
+   <p>We focus on creating useful, thoughtful and polished digital experiences for businesses.</p>
   </div>
+  <div class="why-grid">
+   <div class="why-item reveal"><h3>Professional Quality</h3><p>Careful attention to visual details and project requirements.</p></div>
+   <div class="why-item reveal"><h3>Responsive Design</h3><p>Designed to work smoothly on mobile, tablet and desktop.</p></div>
+   <div class="why-item reveal"><h3>Clear Packages</h3><p>Understandable starting prices and project discussions.</p></div>
+   <div class="why-item reveal"><h3>Direct Support</h3><p>Easy communication with us through WhatsApp.</p></div>
+  </div>
+ </div>
 </section>
 
 <section id="process">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="kicker">How We Work</div>
-      <h2>From Idea to Execution</h2>
-      <p>A simple and transparent process for every project.</p>
-    </div>
-    <div class="process-grid">
-      <div class="process-item reveal">
-        <div class="process-number">01</div>
-        <h3>Share Your Idea</h3>
-        <p>Tell us about your business and project requirements.</p>
-      </div>
-      <div class="process-item reveal">
-        <div class="process-number">02</div>
-        <h3>Discuss & Plan</h3>
-        <p>We discuss the scope, pricing and project direction.</p>
-      </div>
-      <div class="process-item reveal">
-        <div class="process-number">03</div>
-        <h3>Design & Create</h3>
-        <p>Our creative process turns your idea into a design.</p>
-      </div>
-      <div class="process-item reveal">
-        <div class="process-number">04</div>
-        <h3>Review & Deliver</h3>
-        <p>Review the work and receive the agreed final deliverables.</p>
-      </div>
-    </div>
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Our Process</div>
+   <h2>A Simple Way to Get Started</h2>
+   <p>From the first conversation to the final delivery, we keep the process clear.</p>
   </div>
+  <div class="process-grid">
+   <div class="process-item reveal"><div class="process-number">01</div><h3>Share Your Idea</h3><p>Tell us about your business and what you need.</p></div>
+   <div class="process-item reveal"><div class="process-number">02</div><h3>Discuss & Plan</h3><p>We discuss scope, pricing and project direction.</p></div>
+   <div class="process-item reveal"><div class="process-number">03</div><h3>Design & Create</h3><p>We develop your design according to the agreed plan.</p></div>
+   <div class="process-item reveal"><div class="process-number">04</div><h3>Review & Deliver</h3><p>You review the work and receive the agreed deliverables.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="faq">
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Questions & Answers</div>
+   <h2>Frequently Asked Questions</h2>
+   <p>A few useful details before starting your project.</p>
+  </div>
+  <div class="faq-list">
+   <details class="faq-item reveal">
+    <summary>How do I start a project with NEXO?</summary>
+    <p>Choose a package or fill out the inquiry form. Your WhatsApp will open with the project details so you can send us your enquiry.</p>
+   </details>
+   <details class="faq-item reveal">
+    <summary>Are the displayed prices final?</summary>
+    <p>Displayed prices are starting prices. Final pricing depends on the agreed project scope, requirements and any additional services.</p>
+   </details>
+   <details class="faq-item reveal">
+    <summary>Will my website work on mobile phones?</summary>
+    <p>Our website packages include responsive design so the agreed website layout adapts to mobile and desktop screens.</p>
+   </details>
+   <details class="faq-item reveal">
+    <summary>How can I discuss my requirements?</summary>
+    <p>You can use the inquiry form or the WhatsApp contact link to discuss your project directly with NEXO.</p>
+   </details>
+  </div>
+ </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="container contact-grid">
-    <div class="contact-copy reveal">
-      <div class="kicker">Let's Work Together</div>
-      <h2>Have a Project in Mind?</h2>
-      <p>Tell us what you need. We'll connect with you to understand your project and discuss the next steps.</p>
-      <div class="contact-detail">✉ Direct WhatsApp Communication</div>
-      <div class="contact-detail">📍 Bettiah, Bihar, India</div>
-      <div class="contact-detail">✦ Website · Branding · Creative Design</div>
-    </div>
-
-    <div class="form-box reveal">
-      <h3>Start Your Project</h3>
-      <form id="inquiryForm">
-        <div class="form-grid">
-          <div class="field">
-            <label>Your Name *</label>
-            <input id="name" required placeholder="Enter your name">
-          </div>
-          <div class="field">
-            <label>WhatsApp Number *</label>
-            <input id="phone" required type="tel" placeholder="Your mobile number">
-          </div>
-          <div class="field full">
-            <label>Business / Brand Name</label>
-            <input id="business" placeholder="Your business name">
-          </div>
-          <div class="field">
-            <label>Choose Service *</label>
-            <select id="service" required>
-              <option value="">Select service</option>
-              <option>Website Design</option>
-              <option>Logo Design</option>
-              <option>Branding</option>
-              <option>Creative Design</option>
-            </select>
-          </div>
-          <div class="field">
-            <label>Selected Package</label>
-            <input id="package" placeholder="Package name">
-          </div>
-          <div class="field full">
-            <label>Project Details</label>
-            <textarea id="details" placeholder="Tell us a little about your project..."></textarea>
-          </div>
-        </div>
-        <button class="btn" type="submit">Send Inquiry on WhatsApp ↗</button>
-        <p class="form-note">Your WhatsApp will open with your enquiry details. Please tap Send to submit.</p>
-      </form>
-    </div>
+ <div class="container contact-grid">
+  <div class="contact-copy reveal">
+   <div class="kicker">Let's Create Together</div>
+   <h2>Your Next Big Idea Starts Here.</h2>
+   <p>Have a business, brand or creative project in mind? Tell us what you need. We'll connect with you and discuss the next steps.</p>
+   <div class="contact-detail">✦ <b>Studio:</b> NEXO Creative Design Studio</div>
+   <div class="contact-detail">⌖ <b>Location:</b> Bettiah, Bihar, India</div>
+   <div class="contact-detail">✆ <b>WhatsApp:</b> +91 8789280667</div>
+   <div class="contact-detail">✧ <b>Services:</b> Websites · Branding · Creative Design</div>
   </div>
+  <div class="form-box reveal">
+   <h3>Tell Us About Your Project</h3>
+   <form id="inquiryForm">
+    <div class="form-grid">
+     <div class="field">
+      <label for="name">Your Name *</label>
+      <input id="name" required placeholder="Enter your name">
+     </div>
+     <div class="field">
+      <label for="phone">WhatsApp Number *</label>
+      <input id="phone" required type="tel" inputmode="tel" placeholder="Your mobile number">
+     </div>
+     <div class="field full">
+      <label for="business">Business / Brand Name</label>
+      <input id="business" placeholder="Your business name">
+     </div>
+     <div class="field">
+      <label for="service">Choose Service *</label>
+      <select id="service" required>
+       <option value="">Select service</option>
+       <option>Website Design</option>
+       <option>Logo Design</option>
+       <option>Branding</option>
+       <option>Creative Design</option>
+      </select>
+     </div>
+     <div class="field">
+      <label for="package">Selected Package</label>
+      <input id="package" placeholder="Choose a package above">
+     </div>
+     <div class="field full">
+      <label for="details">Project Details</label>
+      <textarea id="details" placeholder="Tell us what you would like us to create..."></textarea>
+     </div>
+    </div>
+    <button class="btn" type="submit">Send Inquiry on WhatsApp ↗</button>
+    <p class="form-note">WhatsApp will open with your details. Please review and tap Send.</p>
+   </form>
+  </div>
+ </div>
 </section>
 </main>
 
 <footer>
-  <div class="container">
-    <div class="footer-top">
-      <div>
-        <div class="footer-brand">NEXO<span>.</span></div>
-        <p>Creative Design Studio — Ideas into impact.</p>
-      </div>
-      <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#pricing">Packages</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-    <div class="copyright">© 2026 NEXO Creative Design Studio. All rights reserved.</div>
+ <div class="container">
+  <div class="footer-top">
+   <div class="footer-brand">
+    <img src="./logo.png" alt="NEXO Logo">
+    <p>Creative Design Studio — Ideas into impact.</p>
+   </div>
+   <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Packages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+   </div>
   </div>
+  <div class="copyright">
+   <span>© 2026 NEXO Creative Design Studio. All rights reserved.</span>
+   <span>Designed with creativity and purpose.</span>
+  </div>
+ </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/918789280667" target="_blank" aria-label="WhatsApp">✆</a>
+<a class="whatsapp" href="https://wa.me/918789280667" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
 
 <script>
-function toggleMenu(){
-  document.getElementById('navLinks').classList.toggle('open');
-}
-function closeMenu(){
-  document.getElementById('navLinks').classList.remove('open');
-}
-function choosePackage(service,pack,price){
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+
+menuBtn.addEventListener('click',()=>{
+ const isOpen=navLinks.classList.toggle('open');
+ menuBtn.setAttribute('aria-expanded',String(isOpen));
+ menuBtn.textContent=isOpen?'×':'☰';
+});
+
+navLinks.querySelectorAll('a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  navLinks.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded','false');
+  menuBtn.textContent='☰';
+ });
+});
+
+document.querySelectorAll('.package-btn').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const service=button.dataset.service;
+  const pack=button.dataset.package;
+  const price=button.dataset.price;
   document.getElementById('service').value=service;
   document.getElementById('package').value=pack+' — '+price;
   document.getElementById('contact').scrollIntoView({behavior:'smooth'});
-}
-document.getElementById('inquiryForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const name=document.getElementById('name').value.trim();
-  const phone=document.getElementById('phone').value.trim();
-  const business=document.getElementById('business').value.trim();
-  const service=document.getElementById('service').value;
-  const pack=document.getElementById('package').value.trim();
-  const details=document.getElementById('details').value.trim();
-  if(!name||!phone||!service){
-    alert('Please fill in all required fields.');
-    return;
-  }
-  const message=
-`Hello NEXO,
+ });
+});
 
-I want to enquire about your services.
+document.getElementById('inquiryForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const business=document.getElementById('business').value.trim();
+ const service=document.getElementById('service').value;
+ const pack=document.getElementById('package').value.trim();
+ const details=document.getElementById('details').value.trim();
+
+ if(!name||!phone||!service){
+  alert('Please fill in your name, WhatsApp number and service.');
+  return;
+ }
+
+ const message=`Hello NEXO,
+
+I would like to enquire about your services.
 
 Name: ${name}
-WhatsApp: ${phone}
-Business: ${business||'Not provided'}
+My WhatsApp Number: ${phone}
+Business / Brand: ${business||'Not provided'}
 Service: ${service}
 Package: ${pack||'Not selected'}
 Project Details: ${details||'Not provided'}
 
-Please contact me with more details.`;
-  window.open('https://wa.me/918789280667?text='+encodeURIComponent(message),'_blank');
+Please contact me to discuss my project.
+
+Thank you.`;
+
+ window.open(
+  'https://wa.me/918789280667?text='+encodeURIComponent(message),
+  '_blank'
+ );
 });
+
 const observer=new IntersectionObserver((entries)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add('show');
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.10});
+
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
-
 </body>
 </html>
