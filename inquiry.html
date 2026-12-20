@@ -8,7 +8,6 @@
 <meta name="description" content="Send your project inquiry to NEXO Creative Design Studio.">
 <title>Project Inquiry | NEXO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
@@ -22,223 +21,61 @@
   --border:#e5eaf1;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{
-  font-family:'DM Sans',sans-serif;
-  color:var(--text);
-  background:#f5f7fb;
-  line-height:1.6;
-}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:#f5f7fb;line-height:1.6}
 a{text-decoration:none;color:inherit}
 .container{width:min(1160px,90%);margin:auto}
 
-/* HEADER - MATCH HOMEPAGE */
 header{
-  height:82px;
-  background:rgba(255,255,255,.96);
-  backdrop-filter:blur(16px);
-  border-bottom:1px solid rgba(10,30,60,.07);
-  position:sticky;
-  top:0;
-  z-index:100;
+  height:82px;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(16px);border-bottom:1px solid rgba(10,30,60,.07);
+  position:sticky;top:0;z-index:100;
 }
-.navbar{
-  height:100%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.logo{
-  display:flex;
-  align-items:center;
-  flex-shrink:0;
-}
-.logo img{
-  width:145px;
-  height:58px;
-  max-height:58px;
-  object-fit:contain;
-  object-position:left center;
-}
-.back-link{
-  font-size:13px;
-  font-weight:700;
-  color:var(--blue);
-}
+.navbar{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;flex-shrink:0}
+.logo img{width:145px;height:58px;max-height:58px;object-fit:contain;object-position:left center}
+.back-link{font-size:13px;font-weight:700;color:var(--blue)}
 
-/* HERO */
-.hero{
-  background:linear-gradient(120deg,#07152e,#153d72);
-  padding:65px 0 105px;
-  color:#fff;
-  text-align:center;
-}
-.hero-label{
-  color:#ffb184;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  margin-bottom:14px;
-}
-.hero h1{
-  font-family:'Manrope',sans-serif;
-  font-size:clamp(32px,5vw,48px);
-  line-height:1.2;
-  margin-bottom:13px;
-}
-.hero p{
-  color:#c4d0e0;
-  font-size:14px;
-}
+.hero{background:linear-gradient(120deg,#07152e,#153d72);padding:65px 0 105px;color:#fff;text-align:center}
+.hero-label{color:#ffb184;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-family:'Manrope',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1.2;margin-bottom:13px}
+.hero p{color:#c4d0e0;font-size:14px}
 
-/* FORM CARD */
-.form-wrap{
-  margin-top:-55px;
-  padding-bottom:75px;
-}
-.form-card{
-  max-width:760px;
-  margin:auto;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:17px;
-  padding:38px;
-  box-shadow:0 20px 55px rgba(12,31,65,.09);
-}
+.form-wrap{margin-top:-55px;padding-bottom:75px}
+.form-card{max-width:760px;margin:auto;background:#fff;border:1px solid var(--border);border-radius:17px;padding:38px;box-shadow:0 20px 55px rgba(12,31,65,.09)}
 .form-heading{margin-bottom:28px}
-.form-heading h2{
-  font-family:'Manrope',sans-serif;
-  color:var(--navy);
-  font-size:23px;
-  margin-bottom:5px;
-}
+.form-heading h2{font-family:'Manrope',sans-serif;color:var(--navy);font-size:23px;margin-bottom:5px}
 .form-heading p{font-size:13px;color:var(--muted)}
-.form-section-title{
-  font-size:11px;
-  letter-spacing:1.5px;
-  font-weight:800;
-  color:var(--orange);
-  text-transform:uppercase;
-  margin:27px 0 16px;
-}
-.form-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:19px;
-}
+.form-section-title{font-size:11px;letter-spacing:1.5px;font-weight:800;color:var(--orange);text-transform:uppercase;margin:27px 0 16px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
 .field{display:flex;flex-direction:column;gap:7px}
 .field.full{grid-column:1/-1}
-label{
-  font-size:12px;
-  font-weight:700;
-  color:#344259;
-}
-input,select,textarea{
-  width:100%;
-  border:1px solid #dfe5ee;
-  background:#fff;
-  padding:14px;
-  border-radius:8px;
-  color:var(--text);
-  font:14px 'DM Sans',sans-serif;
-  outline:none;
-  transition:.2s;
-}
-input:focus,select:focus,textarea:focus{
-  border-color:var(--blue);
-  box-shadow:0 0 0 3px rgba(18,59,120,.08);
-}
+label{font-size:12px;font-weight:700;color:#344259}
+input,select,textarea{width:100%;border:1px solid #dfe5ee;background:#fff;padding:14px;border-radius:8px;color:var(--text);font:14px 'DM Sans',sans-serif;outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(18,59,120,.08)}
 input::placeholder,textarea::placeholder{color:#a0aaba}
 select{cursor:pointer}
-textarea{
-  min-height:145px;
-  resize:vertical;
-  line-height:1.7;
-}
-.field-note{
-  font-size:11px;
-  color:var(--muted);
-}
+textarea{min-height:145px;resize:vertical;line-height:1.7}
+.field-note{font-size:11px;color:var(--muted)}
 
-/* SELECTED PACKAGE */
-.package-summary{
-  display:none;
-  background:#f5f8fd;
-  border:1px solid #e0e8f4;
-  border-radius:10px;
-  padding:16px 18px;
-  margin-top:18px;
-}
+.package-summary{display:none;background:#f5f8fd;border:1px solid #e0e8f4;border-radius:10px;padding:16px 18px;margin-top:18px}
 .package-summary.show{display:block}
-.summary-top{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-}
-.summary-top span{
-  color:var(--muted);
-  font-size:12px;
-}
-.summary-top strong{
-  color:var(--navy);
-  font-family:'Manrope',sans-serif;
-  font-size:20px;
-}
-.summary-description{
-  color:var(--muted);
-  font-size:11px;
-  margin-top:5px;
-}
+.summary-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.summary-top span{color:var(--muted);font-size:12px}
+.summary-top strong{color:var(--navy);font-family:'Manrope',sans-serif;font-size:20px}
+.summary-description{color:var(--muted);font-size:11px;margin-top:5px}
 
-/* BUTTON */
-.submit-btn{
-  width:100%;
-  margin-top:27px;
-  padding:16px 20px;
-  border:0;
-  border-radius:8px;
-  background:var(--orange);
-  color:#fff;
-  font-size:14px;
-  font-weight:800;
-  cursor:pointer;
-  transition:.25s;
-}
-.submit-btn:hover{
-  background:#ed6727;
-  transform:translateY(-2px);
-}
-.submit-btn:disabled{
-  opacity:.5;
-  cursor:not-allowed;
-  transform:none;
-}
-.privacy-note{
-  text-align:center;
-  font-size:11px;
-  color:var(--muted);
-  margin-top:13px;
-}
+.submit-btn{width:100%;margin-top:27px;padding:16px 20px;border:0;border-radius:8px;background:var(--orange);color:#fff;font-size:14px;font-weight:800;cursor:pointer;transition:.25s}
+.submit-btn:hover{background:#ed6727;transform:translateY(-2px)}
+.submit-btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.privacy-note{text-align:center;font-size:11px;color:var(--muted);margin-top:13px}
 .privacy-note span{color:#16845a}
 
-/* FOOTER */
-footer{
-  background:#061126;
-  color:#fff;
-  padding:25px 0;
-  text-align:center;
-}
+footer{background:#061126;color:#fff;padding:25px 0;text-align:center}
 footer p{font-size:11px;color:#aab7ca}
 
-/* RESPONSIVE */
 @media(max-width:600px){
   .navbar{height:70px}
-  .logo img{
-    width:125px;
-    height:52px;
-  }
+  .logo img{width:125px;height:52px}
   .hero{padding:52px 0 88px}
   .form-card{padding:25px 19px;border-radius:13px}
   .form-grid{grid-template-columns:1fr}
@@ -271,14 +108,12 @@ footer p{font-size:11px;color:#aab7ca}
 <main class="form-wrap">
   <div class="container">
     <div class="form-card">
-
       <div class="form-heading">
         <h2>Project Inquiry</h2>
         <p>Complete the details below. Your inquiry message will be prepared automatically.</p>
       </div>
 
       <form id="inquiryForm">
-
         <div class="form-section-title">01 — Customer Details</div>
 
         <div class="form-grid">
@@ -342,7 +177,6 @@ footer p{font-size:11px;color:#aab7ca}
         <div class="privacy-note">
           <span>●</span> Your inquiry will open directly in WhatsApp. You can review and send it there.
         </div>
-
       </form>
     </div>
   </div>
@@ -361,72 +195,76 @@ const WHATSAPP_NUMBER = "918789280667";
 const packageData = {
   "Logo & Branding": [
     {
-      name:"Starter",
+      name:"Basic Logo",
+      price:99,
+      description:"A simple logo design with one concept and final JPG or PNG file."
+    },
+    {
+      name:"Professional Logo",
+      price:499,
+      description:"Professional logo design with two initial concepts and final high-resolution files."
+    },
+    {
+      name:"Complete Brand Kit",
       price:999,
-      description:"1 logo concept, 1 final design, 2 revisions, JPG and PNG files."
-    },
-    {
-      name:"Professional",
-      price:1999,
-      description:"2 logo concepts, 1 final design, 4 revisions, transparent PNG and basic color palette."
-    },
-    {
-      name:"Premium",
-      price:3999,
-      description:"3 logo concepts, 1 final design, 5 revisions, transparent PNG, brand color palette and business card design."
+      description:"Complete brand identity kit including logo variations, brand color palette, typography selection and social profile branding assets."
     }
   ],
+
   "Website Design": [
     {
       name:"Basic Website",
-      price:4999,
-      description:"A professional basic website for your business."
+      price:2999,
+      description:"A responsive one-page business website with essential business information and contact options."
     },
     {
       name:"Professional Website",
-      price:9999,
-      description:"A multi-section professional business website."
+      price:5999,
+      description:"A professional responsive business website with up to 5 pages, contact form and WhatsApp integration."
     },
     {
-      name:"Premium Website",
-      price:14999,
-      description:"A premium website with advanced design and features."
+      name:"Business Website",
+      price:9999,
+      description:"An advanced business website with up to 8 pages, custom layout, enquiry form and basic SEO setup."
     }
   ],
+
   "Creative Design": [
     {
-      name:"Starter",
+      name:"Starter Creative",
+      price:199,
+      description:"One professionally designed social media creative."
+    },
+    {
+      name:"Professional Creative",
       price:499,
-      description:"Basic creative design service for your business."
+      description:"Three custom social media creatives for your business."
     },
     {
-      name:"Professional",
+      name:"Brand Creative Pack",
       price:999,
-      description:"Professional creative design for your brand."
-    },
-    {
-      name:"Premium",
-      price:1999,
-      description:"Premium creative design package for your business."
+      description:"Eight professionally designed social media creatives with consistent brand styling."
     }
   ],
+
   "Social Media Design": [
     {
-      name:"Starter",
+      name:"Starter Creative",
+      price:199,
+      description:"One social media creative design."
+    },
+    {
+      name:"Professional Creative",
       price:499,
-      description:"Social media creative design starter package."
+      description:"Three custom social media creative designs."
     },
     {
-      name:"Professional",
+      name:"Brand Creative Pack",
       price:999,
-      description:"Professional social media creative package."
-    },
-    {
-      name:"Premium",
-      price:1999,
-      description:"Premium social media design package."
+      description:"Eight social media creative designs with consistent brand styling."
     }
   ],
+
   "Other Design Services": [
     {
       name:"Custom Project",
@@ -440,9 +278,6 @@ const serviceSelect = document.getElementById("service");
 const packageSelect = document.getElementById("package");
 const detailsField = document.getElementById("details");
 const summary = document.getElementById("packageSummary");
-
-let currentPackagePrice = "";
-let currentPackageDescription = "";
 
 function getSelectedPackage(){
   const service = serviceSelect.value;
@@ -512,25 +347,20 @@ function updateSummary(){
     return;
   }
 
-  currentPackagePrice = selected.price
+  const priceText = selected.price
     ? "₹" + selected.price.toLocaleString("en-IN")
     : "To Be Discussed";
-
-  currentPackageDescription = selected.description;
 
   document.getElementById("summaryName").textContent =
     serviceSelect.value + " — " + selected.name;
 
-  document.getElementById("summaryPrice").textContent = currentPackagePrice;
-  document.getElementById("summaryDescription").textContent =
-    selected.description;
+  document.getElementById("summaryPrice").textContent = priceText;
+  document.getElementById("summaryDescription").textContent = selected.description;
 
   summary.classList.add("show");
-
   updateAutomaticDetails();
 }
 
-/* Update project details when customer details change */
 document.getElementById("customerName").addEventListener("input", updateAutomaticDetails);
 document.getElementById("business").addEventListener("input", updateAutomaticDetails);
 serviceSelect.addEventListener("change", updatePackageOptions);
@@ -540,7 +370,6 @@ packageSelect.addEventListener("change", updateSummary);
 const params = new URLSearchParams(window.location.search);
 const urlService = params.get("service");
 const urlPackage = params.get("package");
-const urlPrice = params.get("price");
 
 if(urlService){
   const matchingOption = Array.from(serviceSelect.options)
@@ -595,6 +424,7 @@ document.getElementById("inquiryForm").addEventListener("submit", function(event
 `Hello NEXO,
 
 I would like to enquire about your services.
+
 CUSTOMER DETAILS
 Name: ${name}
 Contact Number: ${mobile}
