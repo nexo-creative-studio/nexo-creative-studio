@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a36">
+<meta name="description" content="Contact NEXO Creative Design Studio for professional website design, logo design and creative services.">
+<title>Project Inquiry | NEXO Creative Design Studio</title>
+
+<style>
+:root{
+--navy:#071a36;
+--blue:#123d78;
+--orange:#ff8b35;
+--light:#f4f7fc;
+--text:#17243a;
+--muted:#68758a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:var(--light);
+color:var(--text);
+line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+header{
+background:var(--navy);
+color:white;
+padding:16px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:20;
+box-shadow:0 5px 20px #00102b25;
+}
+.brand{font-size:25px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--orange)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{font-size:14px;color:#e2e9f5}
+nav a:hover{color:var(--orange)}
+.nav-btn{
+background:var(--orange);
+color:#171717;
+padding:10px 17px;
+border-radius:7px;
+font-weight:700;
+}
+.hero{
+background:linear-gradient(120deg,#071a36,#123d78);
+color:white;
+padding:55px 7% 65px;
+text-align:center;
+}
+.tag{
+display:inline-block;
+color:#ffb276;
+border:1px solid #ffffff30;
+padding:7px 15px;
+border-radius:30px;
+font-size:12px;
+letter-spacing:1px;
+margin-bottom:15px;
+}
+.hero h1{font-size:clamp(32px,5vw,45px)}
+.hero h1 span{color:var(--orange)}
+.hero p{color:#d6e0f1;margin-top:12px}
+.main{
+max-width:850px;
+margin:45px auto 70px;
+padding:0 20px;
+}
+.form-card{
+background:white;
+border:1px solid #e3e9f2;
+border-radius:18px;
+padding:35px;
+box-shadow:0 15px 45px #10264b0c;
+}
+.form-heading{margin-bottom:25px}
+.form-heading h2{font-size:25px}
+.form-heading p{color:var(--muted);font-size:14px}
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+.field{margin-bottom:18px}
+.field.full{grid-column:1/-1}
+label{
+display:block;
+font-size:13px;
+font-weight:700;
+margin-bottom:7px;
+}
+input,select,textarea{
+width:100%;
+padding:13px 14px;
+border:1px solid #dce3ed;
+border-radius:8px;
+background:#fbfcfe;
+color:var(--text);
+font-family:inherit;
+font-size:14px;
+outline:none;
+transition:.2s;
+}
+input:focus,select:focus,textarea:focus{
+border-color:var(--blue);
+box-shadow:0 0 0 3px #123d7812;
+}
+textarea{min-height:120px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#9aa5b5}
+.required{color:#e45b42}
+.submit-btn{
+width:100%;
+border:none;
+border-radius:9px;
+padding:15px;
+background:var(--orange);
+color:#171717;
+font-size:15px;
+font-weight:800;
+cursor:pointer;
+transition:.25s;
+}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #ff8b3540}
+.privacy{
+text-align:center;
+font-size:12px;
+color:var(--muted);
+margin-top:15px;
+}
+.info{
+margin-top:22px;
+background:#f2f6fc;
+padding:18px;
+border-radius:10px;
+font-size:13px;
+color:#52627a;
+}
+.info strong{color:var(--navy)}
+footer{
+background:#061329;
+color:#b8c5d8;
+padding:30px 7%;
+text-align:center;
+font-size:13px;
+}
+footer strong{color:white}
+footer a{color:var(--orange)}
+@media(max-width:600px){
+header{padding:14px 5%}
+.brand{font-size:22px}
+nav a:not(.nav-btn){display:none}
+.hero{padding:45px 5% 55px}
+.main{margin:30px auto 50px;padding:0 14px}
+.form-card{padding:23px 17px}
+.form-grid{grid-template-columns:1fr;gap:0}
+.field.full{grid-column:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a class="brand" href="index.html">NEXO<span>.</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="website-design.html">Websites</a>
+<a href="logo-design.html">Logo Design</a>
+<a class="nav-btn" href="creative-design.html">Our Services</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="tag">LET'S WORK TOGETHER</div>
+<h1>Start Your <span>Project With NEXO.</span></h1>
+<p>Share your requirements. Let's create something professional together.</p>
+</section>
+
+<main class="main">
+<div class="form-card">
+
+<div class="form-heading">
+<h2>Project Inquiry Form</h2>
+<p>Please fill in your details. Our team will contact you on WhatsApp.</p>
+</div>
+
+<form id="inquiryForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label for="name">Your Full Name <span class="required">*</span></label>
+<input type="text" id="name" placeholder="Enter your name" required maxlength="80">
+</div>
+
+<div class="field">
+<label for="phone">WhatsApp Number <span class="required">*</span></label>
+<input type="tel" id="phone" placeholder="Enter your mobile number" required inputmode="numeric" pattern="[0-9+\-\s]{10,15}" maxlength="15">
+</div>
+
+<div class="field">
+<label for="business">Business / Brand Name</label>
+<input type="text" id="business" placeholder="Enter business or brand name" maxlength="100">
+</div>
+
+<div class="field">
+<label for="service">Select Your Service <span class="required">*</span></label>
+<select id="service" required>
+<option value="">Choose a service</option>
+<option value="Website Design">Website Design & Development</option>
+<option value="Logo Design">Logo Design & Branding</option>
+<option value="Social Media Design">Social Media Design</option>
+<option value="YouTube Thumbnail">YouTube Thumbnail Design</option>
+<option value="Marketing Creatives">Marketing Creatives</option>
+<option value="Custom Graphic Design">Custom Graphic Design</option>
+<option value="Creative Design">Other Creative Design</option>
+</select>
+</div>
+
+<div class="field">
+<label for="package">Select Package</label>
+<select id="package">
+<option value="">Choose a package (if applicable)</option>
+<option value="Landing Page - ₹2,999">Landing Page - ₹2,999</option>
+<option value="Business Website - ₹5,999">Business Website - ₹5,999</option>
+<option value="E-Commerce Website - ₹12,999">E-Commerce Website - ₹12,999</option>
+<option value="Basic Logo - ₹299">Basic Logo - ₹299</option>
+<option value="Professional Logo - ₹799">Professional Logo - ₹799</option>
+<option value="Complete Brand Identity - ₹1,999">Complete Brand Identity - ₹1,999</option>
+<option value="Custom Requirement">Custom Requirement</option>
+</select>
+</div>
+
+<div class="field">
+<label for="budget">Your Budget</label>
+<select id="budget">
+<option value="">Select your budget</option>
+<option value="Under ₹1,000">Under ₹1,000</option>
+<option value="₹1,000 - ₹3,000">₹1,000 - ₹3,000</option>
+<option value="₹3,000 - ₹6,000">₹3,000 - ₹6,000</option>
+<option value="₹6,000 - ₹15,000">₹6,000 - ₹15,000</option>
+<option value="Above ₹15,000">Above ₹15,000</option>
+<option value="Need a suggestion">Need a suggestion</option>
+</select>
+</div>
+
+<div class="field full">
+<label for="details">Project Details <span class="required">*</span></label>
+<textarea id="details" placeholder="Tell us about your project, requirements and ideas..." required maxlength="1500"></textarea>
+</div>
+
+</div>
+
+<button type="submit" class="submit-btn">Submit Inquiry on WhatsApp →</button>
+
+<p class="privacy">
+Your details will be included in a WhatsApp message to NEXO.
+</p>
+
+<div class="info">
+<strong>What happens next?</strong><br>
+After submitting, WhatsApp will open with your inquiry message ready.
+Please review the message and press Send to contact NEXO.
+</div>
+
+</form>
+</div>
+</main>
+
+<footer>
+<p><strong>NEXO | Creative Design Studio</strong></p>
+<p>Professional Websites. Creative Digital Experiences.</p>
+<p>Bettiah, Bihar, India · <a href="https://wa.me/918789280667">WhatsApp: +91 8789280667</a></p>
+<p style="margin-top:12px">© 2026 NEXO Creative Design Studio. All Rights Reserved.</p>
+<p><a href="index.html">Back to Home</a></p>
+</footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+const serviceInput = document.getElementById("service");
+const packageInput = document.getElementById("package");
+
+const serviceParam = params.get("service");
+const packageParam = params.get("package");
+const priceParam = params.get("price");
+
+if(serviceParam){
+  const match = [...serviceInput.options].find(
+    option => option.value.toLowerCase() === serviceParam.toLowerCase()
+  );
+  if(match) serviceInput.value = match.value;
+}
+
+if(packageParam){
+  const packageText = packageParam.toLowerCase();
+  const match = [...packageInput.options].find(
+    option => option.value.toLowerCase().startsWith(packageText)
+  );
+  if(match){
+    packageInput.value = match.value;
+  }else{
+    const custom = [...packageInput.options].find(
+      option => option.value === "Custom Requirement"
+    );
+    if(custom) packageInput.value = custom.value;
+  }
+}else if(priceParam){
+  const priceMatch = [...packageInput.options].find(
+    option => option.value.includes(priceParam)
+  );
+  if(priceMatch) packageInput.value = priceMatch.value;
+}
+
+document.getElementById("inquiryForm").addEventListener("submit",function(event){
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const business = document.getElementById("business").value.trim();
+  const service = serviceInput.value;
+  const selectedPackage = packageInput.value || "Not selected";
+  const budget = document.getElementById("budget").value || "Not specified";
+  const details = document.getElementById("details").value.trim();
+
+  if(!name || !phone || !service || !details){
+    alert("Please fill in all required fields.");
+    return;
+  }
+
+  const digits = phone.replace(/\D/g,"");
+  if(digits.length < 10 || digits.length > 13){
+    alert("Please enter a valid WhatsApp mobile number.");
+    return;
+  }
+
+  const message =
+`Hello NEXO Creative Design Studio!
+
+I want to enquire about your services.
+
+CUSTOMER DETAILS
+Name: ${name}
+WhatsApp Number: ${phone}
+Business / Brand: ${business || "Not provided"}
+
+PROJECT DETAILS
+Service: ${service}
+Package: ${selectedPackage}
+Budget: ${budget}
+
+Requirements:
+${details}
+
+Please contact me regarding this project.
+
+Thank you!`;
+
+  const whatsappURL =
+  "https://wa.me/918789280667?text=" + encodeURIComponent(message);
+
+  window.location.href = whatsappURL;
+});
+</script>
+
+</body>
+</html>
