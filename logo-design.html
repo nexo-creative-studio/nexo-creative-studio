@@ -4,400 +4,310 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a36">
-<meta name="description" content="Professional logo design and brand identity services by NEXO Creative Design Studio. Affordable logo design packages for businesses and startups.">
-<title>Logo Design & Branding | NEXO Creative Design Studio</title>
+<meta name="theme-color" content="#07152e">
+<meta name="description" content="Professional logo design and brand identity services by NEXO Creative Design Studio.">
+<title>Logo Design & Branding | NEXO</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root{
---navy:#071a36;
---blue:#123d78;
---orange:#ff8b35;
---light:#f4f7fc;
---text:#17243a;
---muted:#68758a;
+--navy:#07152e;
+--blue:#1455d9;
+--orange:#ff8a35;
+--ink:#17243b;
+--muted:#68758b;
+--light:#f5f8ff;
+--border:#e8edf5;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-font-family:Arial,Helvetica,sans-serif;
-background:var(--light);
-color:var(--text);
-line-height:1.6;
-}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{
-background:var(--navy);
-color:white;
-padding:16px 7%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-position:sticky;
-top:0;
-z-index:20;
-box-shadow:0 5px 20px #00102b25;
-}
-.brand{font-size:25px;font-weight:800;letter-spacing:1px}
-.brand span{color:var(--orange)}
-nav{display:flex;gap:24px;align-items:center}
-nav a{font-size:14px;color:#e2e9f5}
-nav a:hover{color:var(--orange)}
-.nav-btn{
-background:var(--orange);
-color:#171717;
-padding:10px 17px;
-border-radius:7px;
-font-weight:700;
-}
+.container{width:min(1120px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.navbar{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo img{width:140px;max-height:55px;object-fit:contain}
+.nav-links{display:flex;gap:25px;font-size:14px;font-weight:700}
+.nav-links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:9px;font-size:14px;font-weight:800}
+.primary{background:var(--blue);color:white}
+.primary:hover{background:var(--navy)}
+.outline{border:1px solid var(--border);background:white;color:var(--navy)}
 .hero{
-background:linear-gradient(120deg,#071a36,#123d78);
-color:white;
-padding:85px 7% 95px;
-text-align:center;
-position:relative;
-overflow:hidden;
+padding:85px 0;
+background:radial-gradient(circle at 85% 20%,#dfeaff,transparent 32%),linear-gradient(120deg,#fff,#f4f7ff);
 }
-.tag{
-display:inline-block;
-color:#ffb276;
-border:1px solid #ffffff30;
-padding:7px 15px;
-border-radius:30px;
-font-size:12px;
-letter-spacing:1px;
-margin-bottom:20px;
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.tag{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--blue)}
+h1{font-family:'Manrope',sans-serif;color:var(--navy);font-size:clamp(38px,5vw,60px);line-height:1.15;margin:15px 0}
+h1 span{color:var(--blue)}
+.hero p{color:var(--muted);max-width:530px;margin-bottom:25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{
+min-height:330px;border-radius:23px;
+background:linear-gradient(145deg,#07152e,#1755bd);
+display:flex;align-items:center;justify-content:center;
+padding:30px;color:white;box-shadow:0 25px 55px #1455d933;
 }
-.hero h1{
-font-size:clamp(34px,5vw,57px);
-line-height:1.15;
-max-width:850px;
-margin:auto;
+.brand-card{
+width:100%;background:white;border-radius:15px;padding:35px 20px;
+text-align:center;color:var(--navy);
 }
-.hero h1 span{color:var(--orange)}
-.hero p{
-color:#d6e0f1;
-max-width:650px;
-margin:20px auto 27px;
-font-size:16px;
-}
-.btn{
-display:inline-block;
-background:var(--orange);
-color:#171717;
-padding:13px 23px;
-border-radius:8px;
-font-weight:700;
-transition:.25s;
-}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #ff8b3540}
-.btn-outline{
-border:1px solid #ffffff75;
-color:white;
-padding:12px 22px;
-border-radius:8px;
-margin-left:10px;
-}
-.section{padding:70px 7%}
-.section-head{text-align:center;margin-bottom:38px}
-.section-head small{
-color:#e77b2b;
-font-weight:800;
-letter-spacing:1.5px;
-}
-.section-head h2{font-size:clamp(27px,4vw,38px);margin:8px 0}
-.section-head p{color:var(--muted);max-width:650px;margin:auto}
-.features{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
-}
-.feature{
-background:white;
-padding:25px;
-border-radius:14px;
-border:1px solid #e6ebf3;
-box-shadow:0 8px 25px #10264b08;
-transition:.3s;
-}
-.feature:hover{transform:translateY(-5px)}
-.feature-icon{
-width:48px;height:48px;
+.brand-symbol{
+width:75px;height:75px;border:3px solid var(--blue);
+border-radius:22px;margin:0 auto 18px;
 display:grid;place-items:center;
-background:#fff1e6;
-border-radius:12px;
-font-size:23px;
-margin-bottom:14px;
+font-family:'Manrope';font-size:43px;font-weight:800;
+color:var(--blue);transform:rotate(-5deg);
 }
-.feature h3{font-size:18px;margin-bottom:7px}
-.feature p{font-size:14px;color:var(--muted)}
-.pricing{background:#edf2f9}
-.cards{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:22px;
-align-items:stretch;
-}
-.card{
-background:white;
-border:1px solid #e1e7f0;
-border-radius:16px;
-padding:28px 24px;
-position:relative;
-display:flex;
-flex-direction:column;
-box-shadow:0 12px 35px #10264b0b;
-transition:.3s;
-}
-.card:hover{transform:translateY(-7px)}
-.card.popular{border:2px solid var(--orange)}
-.popular-label{
-position:absolute;
-top:-14px;right:20px;
-background:var(--orange);
-color:#171717;
-font-size:11px;
-font-weight:800;
-padding:6px 13px;
-border-radius:20px;
-}
-.card h3{font-size:21px}
-.card .desc{font-size:13px;color:var(--muted);margin:7px 0 18px}
-.price{font-size:34px;font-weight:800;color:var(--navy)}
-.price small{font-size:12px;color:var(--muted);font-weight:500}
-.card ul{list-style:none;margin:22px 0;flex:1}
-.card li{
-font-size:14px;
-padding:8px 0;
-border-bottom:1px solid #edf0f5;
-}
-.card li:before{content:"✓";color:#159765;font-weight:800;margin-right:9px}
-.card .btn{text-align:center;margin-top:10px}
-.note{
-text-align:center;
-color:var(--muted);
-font-size:12px;
-margin-top:25px;
-}
-.process{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:18px;
-}
-.step{
-background:white;
-padding:22px;
-border-radius:12px;
-border:1px solid #e5eaf2;
-}
-.step b{font-size:25px;color:var(--orange)}
-.step h3{font-size:16px;margin:8px 0}
+.brand-name{font-family:'Manrope';font-size:35px;font-weight:800;letter-spacing:5px}
+.brand-name span{color:var(--orange)}
+.brand-card p{font-size:11px;color:var(--muted);letter-spacing:2px;margin:8px 0 0}
+.section{padding:78px 0}
+.light{background:var(--light)}
+.center{text-align:center}
+.label{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:2px}
+.heading{font-family:'Manrope';font-size:clamp(28px,4vw,40px);color:var(--navy);line-height:1.2;margin-top:10px}
+.desc{color:var(--muted);font-size:14px;max-width:620px;margin:12px auto 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+.feature{padding:26px;border:1px solid var(--border);border-radius:15px;background:white}
+.feature-icon{font-size:27px;margin-bottom:12px}
+.feature h3{font-family:'Manrope';color:var(--navy);font-size:18px;margin-bottom:8px}
+.feature p{font-size:13px;color:var(--muted)}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.package{background:white;border:1px solid var(--border);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.package.featured{border:2px solid var(--blue);box-shadow:0 12px 35px #1455d91a}
+.package small{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.package h3{font-family:'Manrope';font-size:21px;color:var(--navy);margin:8px 0}
+.price{font-family:'Manrope';font-size:31px;font-weight:800;color:var(--navy);margin-bottom:14px}
+.package ul{list-style:none;flex:1;margin-bottom:22px}
+.package li{padding:8px 0;border-bottom:1px solid #f0f2f7;color:var(--muted);font-size:13px}
+.package li:before{content:"✓";color:var(--blue);font-weight:800;margin-right:9px}
+.package button{width:100%;border:0;cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.step{background:white;border:1px solid var(--border);border-radius:13px;padding:22px}
+.step b{font-size:27px;color:var(--orange)}
+.step h3{font-size:16px;color:var(--navy);margin:8px 0}
 .step p{font-size:13px;color:var(--muted)}
-.cta{
-margin:0 7% 70px;
-padding:50px 25px;
-text-align:center;
-background:linear-gradient(120deg,#071a36,#16447e);
-border-radius:18px;
-color:white;
+.cta{background:linear-gradient(120deg,#07152e,#174ca8);color:white;border-radius:20px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.cta h2{font-family:'Manrope';font-size:30px;line-height:1.2}
+.cta p{color:#d1def2;font-size:14px;margin-top:10px}
+.orange{background:var(--orange);color:var(--navy);white-space:nowrap}
+.faq{max-width:780px;margin:35px auto 0;display:grid;gap:12px}
+details{padding:17px 20px;border:1px solid var(--border);border-radius:11px;background:white}
+summary{font-weight:800;color:var(--navy);cursor:pointer}
+details p{font-size:13px;color:var(--muted);padding-top:10px}
+footer{background:#061127;color:#aebbd1;text-align:center;padding:25px;font-size:12px}
+@media(max-width:800px){
+.hero-grid{grid-template-columns:1fr}
+.features,.packages{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}
+.nav-links{gap:12px;font-size:12px}
 }
-.cta h2{font-size:30px;margin-bottom:10px}
-.cta p{color:#d8e2f2;margin-bottom:22px}
-footer{
-background:#061329;
-color:#b8c5d8;
-padding:30px 7%;
-text-align:center;
-font-size:13px;
-}
-footer strong{color:white}
-footer a{color:var(--orange)}
-@media(max-width:850px){
-.features,.cards{grid-template-columns:1fr 1fr}
-.process{grid-template-columns:1fr 1fr}
-}
-@media(max-width:600px){
-header{padding:14px 5%}
-nav a:not(.nav-btn){display:none}
-.brand{font-size:22px}
-.hero{padding:65px 5% 75px}
-.section{padding:55px 5%}
-.features,.cards,.process{grid-template-columns:1fr}
-.btn-outline{display:inline-block;margin:12px 0 0}
-.cta{margin:0 5% 50px;padding:38px 18px}
+@media(max-width:560px){
+.navbar{height:68px}
+.nav-links{display:none}
+.hero{padding:60px 0}
+.section{padding:60px 0}
+.features,.packages,.steps{grid-template-columns:1fr}
+.cta{padding:28px;align-items:flex-start;flex-direction:column}
 .cta h2{font-size:25px}
 }
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
-.reveal.show{opacity:1;transform:translateY(0)}
 </style>
 </head>
 
 <body>
 
 <header>
-<a class="brand" href="index.html">NEXO<span>.</span></a>
-<nav>
+<div class="container navbar">
+<a href="index.html">
+<img src="./IMG-20261220-WA0001.jpg" alt="NEXO Logo"
+onerror="this.style.display='none';this.nextElementSibling.style.display='inline-block'">
+<strong style="display:none;color:#07152e;font-size:26px">NEX<span style="color:#ff8a35">O</span></strong>
+</a>
+<nav class="nav-links">
 <a href="index.html">Home</a>
+<a href="#services">Services</a>
 <a href="#packages">Packages</a>
-<a href="#process">How It Works</a>
-<a class="nav-btn" href="inquiry.html?service=Logo%20Design">Get Started</a>
+<a href="#faq">FAQ</a>
 </nav>
+<a href="#packages" class="btn primary">Get Started</a>
+</div>
 </header>
 
 <section class="hero">
-<div class="tag">LOGO DESIGN & BRAND IDENTITY</div>
-<h1>Make Your Brand <span>Unforgettable.</span></h1>
+<div class="container hero-grid">
+<div>
+<div class="tag">NEXO LOGO DESIGN & BRANDING</div>
+<h1>Build a Brand That <span>People Remember.</span></h1>
 <p>
-Your logo is the face of your business.
-We create professional, memorable and meaningful
-logo designs that help your brand stand out.
+Your logo is more than a symbol. It is the face of your business.
+We create thoughtful, professional logo designs and brand identities
+that help your business stand out.
 </p>
-<a class="btn" href="#packages">Explore Packages →</a>
-<a class="btn-outline" href="inquiry.html?service=Logo%20Design">Discuss Your Logo</a>
+<div class="actions">
+<a href="#packages" class="btn primary">Explore Packages →</a>
+<a href="index.html#contact" class="btn outline">Contact Us</a>
+</div>
+</div>
+
+<div class="hero-visual">
+<div class="brand-card">
+<div class="brand-symbol">N</div>
+<div class="brand-name">NEX<span>O</span></div>
+<p>CREATIVE DESIGN STUDIO</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="container center">
+<div class="label">WHAT WE CREATE</div>
+<h2 class="heading">Logo & Brand Identity Solutions</h2>
+<p class="desc">Create a consistent and professional visual identity for your business.</p>
+
+<div class="features">
+<div class="feature">
+<div class="feature-icon">✦</div>
+<h3>Custom Logo Design</h3>
+<p>Distinctive logo concepts designed around your business and brand personality.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🎨</div>
+<h3>Brand Colours</h3>
+<p>A thoughtful colour direction to help your brand maintain a consistent appearance.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🔤</div>
+<h3>Typography</h3>
+<p>Font and lettering choices that support your brand's visual identity.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">📦</div>
+<h3>Brand Identity</h3>
+<p>A coordinated visual direction for presenting your business professionally.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">💼</div>
+<h3>Business Branding</h3>
+<p>Visual design support for new businesses and growing brands.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🖥️</div>
+<h3>Digital Logo Files</h3>
+<p>Logo files prepared for suitable digital and business applications.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section light" id="packages">
+<div class="container center">
+<div class="label">LOGO DESIGN PACKAGES</div>
+<h2 class="heading">Choose Your Branding Package</h2>
+<p class="desc">Select a package and share your brand requirements with us.</p>
+
+<div class="packages">
+
+<article class="package">
+<small>Basic</small>
+<h3>Basic Logo</h3>
+<div class="price">₹299</div>
+<ul>
+<li>Simple Logo Design</li>
+<li>Clean Typography</li>
+<li>Digital Logo File</li>
+<li>Business Use</li>
+</ul>
+<button class="btn primary" onclick="inquire('Basic Logo','₹299')">Choose Package →</button>
+</article>
+
+<article class="package featured">
+<small>Most Popular</small>
+<h3>Professional Logo</h3>
+<div class="price">₹799</div>
+<ul>
+<li>Custom Logo Concept</li>
+<li>Professional Design</li>
+<li>High Quality Files</li>
+<li>Business Branding</li>
+</ul>
+<button class="btn primary" onclick="inquire('Professional Logo','₹799')">Choose Package →</button>
+</article>
+
+<article class="package">
+<small>Complete Branding</small>
+<h3>Complete Brand Identity</h3>
+<div class="price">₹1,999</div>
+<ul>
+<li>Logo Design</li>
+<li>Brand Colour Direction</li>
+<li>Typography Selection</li>
+<li>Brand Identity Assets</li>
+</ul>
+<button class="btn primary" onclick="inquire('Complete Brand Identity','₹1,999')">Choose Package →</button>
+</article>
+
+</div>
+<p class="desc">Prices are starting prices. Final deliverables and pricing will be confirmed after discussing your requirements.</p>
+</div>
 </section>
 
 <section class="section">
-<div class="section-head reveal">
-<small>OUR DESIGN SERVICES</small>
-<h2>Build a Strong Brand Identity</h2>
-<p>Creative design solutions to give your business a professional identity.</p>
-</div>
-
-<div class="features">
-<div class="feature reveal">
-<div class="feature-icon">✏️</div>
-<h3>Custom Logo Design</h3>
-<p>Unique logo concepts designed around your business and brand identity.</p>
-</div>
-<div class="feature reveal">
-<div class="feature-icon">🎨</div>
-<h3>Colour & Typography</h3>
-<p>Carefully selected colours and fonts that give your brand a consistent look.</p>
-</div>
-<div class="feature reveal">
-<div class="feature-icon">✨</div>
-<h3>Brand Identity</h3>
-<p>Professional visual assets to help your business look consistent everywhere.</p>
+<div class="container center">
+<div class="label">OUR PROCESS</div>
+<h2 class="heading">From Idea to Brand Identity</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>Understand Your Brand</h3><p>Tell us your business name, audience and brand idea.</p></div>
+<div class="step"><b>02</b><h3>Explore the Direction</h3><p>We discuss the style and visual direction for your logo.</p></div>
+<div class="step"><b>03</b><h3>Design & Review</h3><p>We create the design and discuss your feedback.</p></div>
+<div class="step"><b>04</b><h3>Final Delivery</h3><p>Receive the agreed final logo and branding files.</p></div>
 </div>
 </div>
 </section>
 
-<section class="section pricing" id="packages">
-<div class="section-head reveal">
-<small>OUR LOGO PACKAGES</small>
-<h2>Choose Your Brand Design Package</h2>
-<p>Affordable logo design packages for startups, shops and growing businesses.</p>
-</div>
-
-<div class="cards">
-
-<div class="card reveal">
-<h3>Basic Logo</h3>
-<p class="desc">A simple and professional start for your brand.</p>
-<div class="price">₹299</div>
-<ul>
-<li>1 logo concept</li>
-<li>Basic typography and colours</li>
-<li>JPG and PNG files</li>
-<li>1 revision</li>
-<li>Digital use</li>
-</ul>
-<a class="btn" href="inquiry.html?service=Logo%20Design&package=Basic%20Logo&price=299">Get Started →</a>
-</div>
-
-<div class="card popular reveal">
-<span class="popular-label">POPULAR CHOICE</span>
-<h3>Professional Logo</h3>
-<p class="desc">A refined identity for a growing business.</p>
-<div class="price">₹799</div>
-<ul>
-<li>2 logo concepts</li>
-<li>Professional design refinement</li>
-<li>Transparent PNG</li>
-<li>JPG and PDF files</li>
-<li>2 revisions</li>
-<li>Digital brand usage</li>
-</ul>
-<a class="btn" href="inquiry.html?service=Logo%20Design&package=Professional%20Logo&price=799">Get Started →</a>
-</div>
-
-<div class="card reveal">
-<h3>Complete Brand Identity</h3>
-<p class="desc">A complete visual identity for your business.</p>
-<div class="price">₹1,999</div>
-<ul>
-<li>Professional logo design</li>
-<li>Logo variations</li>
-<li>Brand colour palette</li>
-<li>Typography selection</li>
-<li>Business card design</li>
-<li>Social media profile kit</li>
-</ul>
-<a class="btn" href="inquiry.html?service=Logo%20Design&package=Complete%20Brand%20Identity&price=1999">Get Started →</a>
-</div>
-
-</div>
-<p class="note">
-* Package prices are as listed. Additional requirements or extra revisions may be quoted separately.
-</p>
-</section>
-
-<section class="section" id="process">
-<div class="section-head reveal">
-<small>OUR WORK PROCESS</small>
-<h2>From Your Idea to Your Logo</h2>
-<p>A simple and clear process to create your brand identity.</p>
-</div>
-
-<div class="process">
-<div class="step reveal">
-<b>01</b>
-<h3>Share Your Idea</h3>
-<p>Tell us your brand name, business type and design requirements.</p>
-</div>
-<div class="step reveal">
-<b>02</b>
-<h3>Design Concepts</h3>
-<p>We create logo concepts based on your brand direction.</p>
-</div>
-<div class="step reveal">
-<b>03</b>
-<h3>Refinement</h3>
-<p>We refine your selected concept using the included revisions.</p>
-</div>
-<div class="step reveal">
-<b>04</b>
-<h3>Final Delivery</h3>
-<p>Your approved logo files are prepared and shared with you.</p>
+<section class="section light" id="faq">
+<div class="container center">
+<div class="label">COMMON QUESTIONS</div>
+<h2 class="heading">Logo Design FAQs</h2>
+<div class="faq">
+<details><summary>Can I get a custom logo for my business?</summary><p>Yes. Share your business details and the style you have in mind through our enquiry form.</p></details>
+<details><summary>Can you create a complete brand identity?</summary><p>Yes. Our Complete Brand Identity package is designed for businesses looking for a coordinated visual direction.</p></details>
+<details><summary>Can I share a reference logo?</summary><p>Yes. You can share a reference link in the enquiry form to explain your preferred style.</p></details>
+<details><summary>How do I place an order?</summary><p>Select a package, submit your project details and send the prefilled enquiry through WhatsApp.</p></details>
 </div>
 </div>
 </section>
 
-<section class="cta reveal">
-<h2>Let's Create Your Brand Identity</h2>
-<p>Have a business idea? Let's give it a professional visual identity.</p>
-<a class="btn" href="inquiry.html?service=Logo%20Design">Start Your Logo Project →</a>
+<section class="section">
+<div class="container">
+<div class="cta">
+<div>
+<h2>Ready to Build Your Brand?</h2>
+<p>Let's create a visual identity that represents your business.</p>
+</div>
+<a href="inquiry.html?service=Logo%20%26%20Branding" class="btn orange">Start Your Project →</a>
+</div>
+</div>
 </section>
 
 <footer>
-<p><strong>NEXO | Creative Design Studio</strong></p>
-<p>Professional Websites. Creative Digital Experiences.</p>
-<p>Bettiah, Bihar, India · <a href="https://wa.me/918789280667">WhatsApp: +91 8789280667</a></p>
-<p style="margin-top:12px">© 2026 NEXO Creative Design Studio. All Rights Reserved.</p>
-<p><a href="index.html">Back to Home</a></p>
+© <span id="year"></span> NEXO Creative Design Studio. All rights reserved.
 </footer>
 
 <script>
-const observer = new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add('show');
-observer.unobserve(entry.target);
-}
+function inquire(packageName,price){
+const params=new URLSearchParams({
+service:"Logo & Branding",
+package:packageName,
+price:price
 });
-},{threshold:0.12});
-
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+window.location.href="inquiry.html?"+params.toString();
+}
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 
 </body>
