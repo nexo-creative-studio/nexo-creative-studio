@@ -5,246 +5,572 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07152e">
+<meta name="description" content="Start your project with NEXO Creative Design Studio. Share your requirements and enquire through WhatsApp.">
 <title>Project Enquiry | NEXO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--navy:#07152e;--blue:#1558d6;--blue2:#2874f0;--ink:#101b30;--muted:#6b788d;--line:#e4eaf3;--light:#f5f8fd}
+:root{
+ --navy:#07152e;--blue:#1558d6;--blue2:#2874f0;
+ --orange:#ff8a35;--ink:#101b30;--muted:#68758a;
+ --light:#f5f8fd;--line:#e8edf5;--white:#fff;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--light);min-height:100vh}
+html{scroll-behavior:smooth}
+body{
+ font-family:'DM Sans',sans-serif;
+ color:var(--ink);
+ background:#f5f8fd;
+ min-width:0;
+ width:100%;
+ overflow-x:hidden;
+}
 a{text-decoration:none;color:inherit}
-header{height:76px;background:#fff;border-bottom:1px solid var(--line)}
-.nav{width:min(1100px,90%);height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;font:800 22px Manrope;letter-spacing:-1px}
-.brand img{width:42px;height:42px;object-fit:contain;border-radius:8px}
-.brand span{color:var(--blue)}
-.back{font-size:13px;font-weight:700;color:var(--blue)}
-main{width:min(1050px,92%);margin:55px auto 75px}
-.intro{text-align:center;margin-bottom:35px}
-.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:800;margin-bottom:12px}
-h1,h2,h3{font-family:Manrope;letter-spacing:-1px}
-h1{font-size:clamp(32px,5vw,44px)}
-.intro p{color:var(--muted);font-size:14px;line-height:1.8;margin-top:12px}
-.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
-.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:30px;box-shadow:0 15px 40px #10264b08}
-.panel h2{font-size:20px;margin-bottom:8px}
-.panel-intro{color:var(--muted);font-size:12px;line-height:1.7;margin-bottom:25px}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+button,input,select,textarea{font:inherit}
+.container{width:min(1100px,90%);margin:0 auto}
+
+/* HEADER */
+header{
+ height:76px;
+ background:rgba(255,255,255,.97);
+ border-bottom:1px solid var(--line);
+ position:sticky;
+ top:0;
+ z-index:100;
+ backdrop-filter:blur(14px);
+}
+.nav{
+ height:100%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+.brand img{
+ width:140px;
+ height:55px;
+ object-fit:contain;
+ object-position:left center;
+ display:block;
+}
+.back-link{
+ font-size:13px;
+ color:var(--blue);
+ font-weight:800;
+}
+
+/* PAGE INTRO */
+.intro{
+ padding:65px 0 35px;
+ text-align:center;
+}
+.kicker{
+ color:var(--blue);
+ font-size:11px;
+ font-weight:800;
+ letter-spacing:2px;
+ text-transform:uppercase;
+}
+.intro h1{
+ font-family:Manrope,sans-serif;
+ font-size:clamp(32px,5vw,48px);
+ letter-spacing:-1.5px;
+ color:var(--navy);
+ line-height:1.15;
+ margin:13px 0;
+}
+.intro p{
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.8;
+ max-width:590px;
+ margin:auto;
+}
+
+/* FORM LAYOUT */
+.main-grid{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) 320px;
+ gap:25px;
+ align-items:start;
+ padding:20px 0 75px;
+}
+.form-card,.summary-card{
+ background:white;
+ border:1px solid var(--line);
+ border-radius:18px;
+ box-shadow:0 15px 45px #10264b08;
+}
+.form-card{padding:32px}
+.form-heading{
+ font-family:Manrope,sans-serif;
+ color:var(--navy);
+ font-size:22px;
+ margin-bottom:7px;
+}
+.form-subtitle{
+ font-size:13px;
+ color:var(--muted);
+ margin-bottom:27px;
+ line-height:1.7;
+}
+.form-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:19px;
+}
+.field{min-width:0}
 .field.full{grid-column:1/-1}
-label{display:block;font-size:12px;font-weight:800;margin-bottom:8px}
-input,select{width:100%;height:48px;padding:0 13px;border:1px solid #dfe6f0;border-radius:8px;background:#fff;font:13px 'DM Sans';color:var(--ink);outline:none}
-input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1558d615}
-input::placeholder{color:#a0aabb}
-.hint{font-size:10px;color:#8792a4;margin-top:6px}
-.submit{width:100%;margin-top:22px;border:0;border-radius:9px;background:var(--blue);color:#fff;padding:16px;font-size:14px;font-weight:800;cursor:pointer;transition:.25s}
-.submit:hover{background:var(--navy);transform:translateY(-2px)}
-.preview{background:var(--navy);color:white;position:sticky;top:20px}
-.preview .kicker{color:#9fc2ff}
-.preview h2{font-size:21px;margin-bottom:12px}
-.preview>p{font-size:12px;line-height:1.8;color:#c3d0e4}
-.message{margin-top:22px;padding:19px;border-radius:11px;background:#fff;color:#334057;font-size:12px;line-height:1.85;white-space:pre-line;min-height:220px;overflow-wrap:anywhere}
-.preview-note{font-size:11px;color:#b8c8df;margin-top:15px;line-height:1.7}
-footer{text-align:center;color:#8390a3;font-size:11px;padding:0 15px 25px}
-@media(max-width:760px){main{margin:38px auto 55px}.layout{grid-template-columns:1fr}.preview{position:static}.panel{padding:23px}.fields{gap:14px}}
-@media(max-width:430px){.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.nav{width:92%}}
+label{
+ display:block;
+ font-size:12px;
+ font-weight:800;
+ color:#26344c;
+ margin-bottom:8px;
+}
+.required{color:#e24b4b}
+input,select,textarea{
+ display:block;
+ width:100%;
+ min-width:0;
+ border:1px solid #dfe6f0;
+ border-radius:9px;
+ background:#fff;
+ color:var(--ink);
+ padding:14px 13px;
+ font-size:13px;
+ outline:none;
+ transition:border-color .2s,box-shadow .2s;
+}
+input:focus,select:focus,textarea:focus{
+ border-color:var(--blue);
+ box-shadow:0 0 0 3px #1558d615;
+}
+input::placeholder,textarea::placeholder{color:#9aa5b5}
+select{appearance:auto}
+textarea{min-height:125px;resize:vertical;line-height:1.7}
+.field-hint{
+ display:block;
+ color:#8995a7;
+ font-size:10px;
+ margin-top:7px;
+ line-height:1.6;
+}
+
+/* SELECTED PACKAGE */
+.selected-info{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ background:#f0f5ff;
+ border:1px solid #dce8ff;
+ border-radius:11px;
+ padding:15px;
+ margin-bottom:24px;
+}
+.selected-info small{
+ display:block;
+ color:#70809a;
+ font-size:10px;
+ font-weight:800;
+ letter-spacing:1px;
+ text-transform:uppercase;
+}
+.selected-info strong{
+ display:block;
+ color:var(--navy);
+ font-size:14px;
+ margin-top:4px;
+}
+.selected-price{
+ font-family:Manrope,sans-serif;
+ color:var(--blue);
+ font-weight:800;
+ font-size:22px;
+ white-space:nowrap;
+}
+
+/* BUTTON */
+.submit-btn{
+ width:100%;
+ border:0;
+ border-radius:10px;
+ background:#1eae62;
+ color:white;
+ font-weight:800;
+ font-size:14px;
+ padding:16px 20px;
+ cursor:pointer;
+ margin-top:22px;
+ transition:transform .25s,background .25s;
+}
+.submit-btn:hover{
+ background:#168d4e;
+ transform:translateY(-2px);
+}
+.submit-note{
+ text-align:center;
+ color:#8b97a8;
+ font-size:10px;
+ line-height:1.7;
+ margin-top:12px;
+}
+
+/* SUMMARY */
+.summary-card{
+ padding:25px;
+ position:sticky;
+ top:100px;
+}
+.summary-card h3{
+ font-family:Manrope,sans-serif;
+ color:var(--navy);
+ font-size:18px;
+ margin-bottom:7px;
+}
+.summary-card>p{
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.7;
+ margin-bottom:20px;
+}
+.summary-row{
+ padding:13px 0;
+ border-bottom:1px solid var(--line);
+ display:flex;
+ justify-content:space-between;
+ gap:12px;
+ font-size:12px;
+}
+.summary-row span{color:var(--muted)}
+.summary-row strong{
+ color:var(--navy);
+ text-align:right;
+ overflow-wrap:anywhere;
+}
+.summary-total{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+ padding-top:20px;
+}
+.summary-total span{font-size:12px;font-weight:800}
+.summary-total strong{
+ color:var(--blue);
+ font:800 25px Manrope;
+}
+.summary-help{
+ background:#f5f8fd;
+ padding:15px;
+ border-radius:10px;
+ margin-top:20px;
+ font-size:11px;
+ line-height:1.8;
+ color:var(--muted);
+}
+.summary-help b{color:var(--navy)}
+footer{
+ background:#061329;
+ color:#9eafc7;
+ text-align:center;
+ padding:24px 15px;
+ font-size:11px;
+}
+
+/* MOBILE */
+@media(max-width:800px){
+ .main-grid{grid-template-columns:minmax(0,1fr)}
+ .summary-card{position:static;grid-row:1}
+}
+@media(max-width:600px){
+ header{height:68px}
+ .brand img{width:120px;height:48px}
+ .intro{padding:48px 0 22px}
+ .intro h1{font-size:34px}
+ .intro p{font-size:13px}
+ .main-grid{padding:15px 0 55px;gap:16px}
+ .form-card{padding:22px 17px}
+ .summary-card{padding:20px}
+ .form-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .field.full{grid-column:auto}
+ .form-heading{font-size:20px}
+ .selected-info{padding:12px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="nav">
-  <a class="brand" href="index.html"><img src="./IMG-20261220-WA0001.jpg" alt="NEXO logo">NEXO<span>.</span></a>
-  <a class="back" href="index.html">← Back to Home</a>
+ <div class="container nav">
+  <a class="brand" href="index.html" aria-label="NEXO Home">
+   <img src="./IMG-20261220-WA0001.jpg" alt="NEXO Creative Design Studio">
+  </a>
+  <a class="back-link" href="index.html">← Back to Home</a>
  </div>
 </header>
 
 <main>
- <div class="intro">
-  <div class="kicker">Let's Talk About Your Project</div>
-  <h1>Start your enquiry.</h1>
-  <p>Share a few details. Your enquiry message will be prepared automatically for WhatsApp.</p>
- </div>
+ <section class="intro">
+  <div class="container">
+   <div class="kicker">LET'S WORK TOGETHER</div>
+   <h1>Start Your Project</h1>
+   <p>Tell us a little about your business and what you need. We'll receive your enquiry directly on WhatsApp.</p>
+  </div>
+ </section>
 
- <div class="layout">
-  <section class="panel">
-   <h2>Your Details</h2>
-   <p class="panel-intro">Fill in your contact details and choose the service you need.</p>
+ <section class="container main-grid">
+
+  <div class="form-card">
+   <h2 class="form-heading">Project Details</h2>
+   <p class="form-subtitle">Fill in the details below. Your selected service, package and price will be included automatically.</p>
+
+   <div class="selected-info">
+    <div>
+     <small>Your selected package</small>
+     <strong id="selectedPackage">Select a package below</strong>
+    </div>
+    <div class="selected-price" id="selectedPrice">—</div>
+   </div>
 
    <form id="enquiryForm">
-    <div class="fields">
+    <div class="form-grid">
+
      <div class="field">
-      <label for="name">Your Name *</label>
-      <input id="name" type="text" placeholder="Enter your name" required>
+      <label for="customerName">Your Name <span class="required">*</span></label>
+      <input id="customerName" name="customerName" type="text" placeholder="Enter your name" required>
      </div>
+
      <div class="field">
-      <label for="phone">WhatsApp Number *</label>
-      <input id="phone" type="tel" inputmode="numeric" placeholder="Your mobile number" required>
+      <label for="phone">WhatsApp / Mobile Number <span class="required">*</span></label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="Enter mobile number" required>
      </div>
+
      <div class="field full">
       <label for="business">Business / Brand Name</label>
-      <input id="business" type="text" placeholder="Enter business or brand name">
+      <input id="business" name="business" type="text" placeholder="Enter your business or brand name">
      </div>
-     <div class="field full">
-      <label for="service">Select Service *</label>
-      <select id="service" required>
+
+     <div class="field">
+      <label for="service">Select Service <span class="required">*</span></label>
+      <select id="service" name="service" required>
        <option value="">Choose a service</option>
-       <option>Website Design</option>
-       <option>Logo & Branding</option>
-       <option>Creative Design</option>
+       <option value="Website Design">Website Design</option>
+       <option value="Logo & Branding">Logo & Branding</option>
+       <option value="Creative Design">Creative Design</option>
       </select>
      </div>
+
      <div class="field">
-      <label for="package">Select Package *</label>
-      <select id="package" required>
+      <label for="package">Select Package <span class="required">*</span></label>
+      <select id="package" name="package" required>
        <option value="">Choose a package</option>
       </select>
      </div>
-     <div class="field">
-      <label for="budget">Your Budget</label>
-      <select id="budget">
-       <option value="Not specified">Select your budget</option>
-       <option>Below ₹1,000</option>
-       <option>₹1,000 – ₹3,000</option>
-       <option>₹3,000 – ₹5,000</option>
-       <option>₹5,000 – ₹10,000</option>
-       <option>₹10,000+</option>
-       <option>Need a suggestion</option>
-      </select>
+
+     <div class="field full">
+      <label for="details">Tell Us About Your Project <span class="required">*</span></label>
+      <textarea id="details" name="details" placeholder="Describe what you need, your ideas, requirements or any specific instructions..." required></textarea>
      </div>
+
+     <div class="field full">
+      <label for="reference">Reference Link (Optional)</label>
+      <input id="reference" name="reference" type="url" placeholder="https://example.com">
+      <span class="field-hint">You can share a website, design or social media link as a reference.</span>
+     </div>
+
     </div>
-    <button class="submit" type="submit">Continue to WhatsApp ↗</button>
-    <p class="hint">Your WhatsApp message is created automatically from the details above.</p>
+
+    <button type="submit" class="submit-btn">Send Enquiry on WhatsApp ↗</button>
+    <p class="submit-note">Your enquiry will open in WhatsApp with the details filled in automatically. Please review and tap Send.</p>
    </form>
-  </section>
+  </div>
 
-  <aside class="panel preview">
-   <div class="kicker">Live Message Preview</div>
-   <h2>Your enquiry message</h2>
-   <p>As you select your service and package, your WhatsApp message updates automatically.</p>
-   <div class="message" id="messagePreview">Hello NEXO! 👋
+  <aside class="summary-card">
+   <h3>Your Enquiry Summary</h3>
+   <p>Review the service and package you selected.</p>
 
-I would like to enquire about your services.
+   <div class="summary-row">
+    <span>Service</span>
+    <strong id="summaryService">Not selected</strong>
+   </div>
+   <div class="summary-row">
+    <span>Package</span>
+    <strong id="summaryPackage">Not selected</strong>
+   </div>
+   <div class="summary-total">
+    <span>Package Price</span>
+    <strong id="summaryPrice">—</strong>
+   </div>
 
-Service: Not selected
-Package: Not selected
-
-Please share more details.
-
-Thank you!</div>
-   <p class="preview-note">When you continue, WhatsApp will open with this message ready to send to NEXO. You only need to tap Send.</p>
+   <div class="summary-help">
+    <b>Need a custom solution?</b><br>
+    Select a custom package or describe your requirements. We'll discuss the suitable scope and price with you.
+   </div>
   </aside>
- </div>
+
+ </section>
 </main>
-<footer>© <span id="year"></span> NEXO Creative Design Studio · Bettiah, Bihar, India</footer>
+
+<footer>
+ © <span id="year"></span> NEXO Creative Design Studio. All rights reserved. · Bettiah, Bihar, India
+</footer>
 
 <script>
-const params=new URLSearchParams(window.location.search);
-const service=document.getElementById('service');
-const packageSelect=document.getElementById('package');
-const budget=document.getElementById('budget');
-const nameInput=document.getElementById('name');
-const phoneInput=document.getElementById('phone');
-const businessInput=document.getElementById('business');
-const preview=document.getElementById('messagePreview');
+const WHATSAPP_NUMBER="918789280667";
 
 const packages={
  "Website Design":[
-  ["Starter Website","2999"],
-  ["Business Website","5999"],
-  ["Advanced Website","12999"]
+  {name:"Starter Website",price:"2999",label:"₹2,999"},
+  {name:"Business Website",price:"5999",label:"₹5,999"},
+  {name:"Advanced Website",price:"12999",label:"₹12,999"}
  ],
  "Logo & Branding":[
-  ["Basic Logo","299"],
-  ["Professional Logo","799"],
-  ["Complete Brand Identity","1999"]
+  {name:"Basic Logo",price:"299",label:"₹299"},
+  {name:"Professional Logo",price:"799",label:"₹799"},
+  {name:"Complete Brand Identity",price:"1999",label:"₹1,999"}
  ],
  "Creative Design":[
-  ["Social Starter","499"],
-  ["Business Creative","999"],
-  ["Custom Creative","Custom Quote"]
+  {name:"Social Starter",price:"499",label:"₹499"},
+  {name:"Business Creative",price:"999",label:"₹999"},
+  {name:"Custom Creative",price:"Custom Quote",label:"Custom Quote"}
  ]
 };
 
-function fillPackages(selected=""){
- const list=packages[service.value]||[];
+const serviceSelect=document.getElementById("service");
+const packageSelect=document.getElementById("package");
+
+const selectedPackage=document.getElementById("selectedPackage");
+const selectedPrice=document.getElementById("selectedPrice");
+
+const summaryService=document.getElementById("summaryService");
+const summaryPackage=document.getElementById("summaryPackage");
+const summaryPrice=document.getElementById("summaryPrice");
+
+function updatePackageOptions(selectedName=""){
+ const service=serviceSelect.value;
+ const available=packages[service]||[];
+
  packageSelect.innerHTML='<option value="">Choose a package</option>';
- list.forEach(item=>{
-  const option=document.createElement('option');
-  option.value=item[0];
-  option.textContent=item[0]+(item[1]==="Custom Quote"?" — Custom Quote":" — ₹"+item[1]);
+
+ available.forEach(item=>{
+  const option=document.createElement("option");
+  option.value=item.name;
+  option.textContent=item.name+" — "+item.label;
   packageSelect.appendChild(option);
  });
- if(selected && list.some(item=>item[0]===selected))packageSelect.value=selected;
- updatePreview();
+
+ if(selectedName && available.some(item=>item.name===selectedName)){
+  packageSelect.value=selectedName;
+ }
+
+ updateSummary();
 }
 
-function updatePreview(){
- const message=
-`Hello NEXO! 👋
+function updateSummary(){
+ const service=serviceSelect.value;
+ const packageName=packageSelect.value;
+ const item=(packages[service]||[]).find(p=>p.name===packageName);
 
-I would like to enquire about your services.
+ summaryService.textContent=service||"Not selected";
+ summaryPackage.textContent=packageName||"Not selected";
 
-Name: ${nameInput.value.trim()||"Not provided"}
-WhatsApp: ${phoneInput.value.trim()||"Not provided"}
-Business / Brand: ${businessInput.value.trim()||"Not provided"}
-
-Service: ${service.value||"Not selected"}
-Package: ${packageSelect.value||"Not selected"}
-Budget: ${budget.value||"Not specified"}
-
-Please share more details about the next steps.
-
-Thank you!`;
- preview.textContent=message;
+ if(item){
+  selectedPackage.textContent=item.name;
+  selectedPrice.textContent=item.label;
+  summaryPrice.textContent=item.label;
+ }else{
+  selectedPackage.textContent="Select a package below";
+  selectedPrice.textContent="—";
+  summaryPrice.textContent="—";
+ }
 }
 
-service.addEventListener('change',()=>fillPackages());
-[nameInput,phoneInput,businessInput,budget,packageSelect].forEach(el=>{
- el.addEventListener('input',updatePreview);
- el.addEventListener('change',updatePreview);
+serviceSelect.addEventListener("change",()=>{
+ updatePackageOptions();
 });
 
-const initialService=params.get('service')||"";
-const initialPackage=params.get('package')||"";
-if(packages[initialService]){
- service.value=initialService;
- fillPackages(initialPackage);
-}else{
- fillPackages();
-}
-const initialPrice=params.get('price');
-if(initialPrice){
- const priceBudget={
-  "2999":"₹1,000 – ₹3,000",
-  "5999":"₹5,000 – ₹10,000",
-  "12999":"₹10,000+",
-  "299":"Below ₹1,000",
-  "799":"Below ₹1,000",
-  "1999":"₹1,000 – ₹3,000",
-  "499":"Below ₹1,000",
-  "999":"Below ₹1,000"
- };
- if(priceBudget[initialPrice])budget.value=priceBudget[initialPrice];
-}
-document.getElementById('year').textContent=new Date().getFullYear();
-updatePreview();
+packageSelect.addEventListener("change",updateSummary);
 
-document.getElementById('enquiryForm').addEventListener('submit',function(e){
- e.preventDefault();
- if(!service.value||!packageSelect.value){
-  alert('Please select a service and package.');
+/* Read selected service/package from the page URL */
+const params=new URLSearchParams(window.location.search);
+const incomingService=params.get("service");
+const incomingPackage=params.get("package");
+const incomingPrice=params.get("price");
+
+if(incomingService && packages[incomingService]){
+ serviceSelect.value=incomingService;
+ updatePackageOptions(incomingPackage||"");
+
+ /* Use the package's official price from the package list.
+    The URL price is not used to override the listed price. */
+}else{
+ updatePackageOptions();
+}
+
+/* If the URL contains a service but no matching package,
+   leave the package selector ready for the customer. */
+if(incomingService && !packages[incomingService]){
+ serviceSelect.value="";
+ updatePackageOptions();
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.getElementById("enquiryForm").addEventListener("submit",function(event){
+ event.preventDefault();
+
+ const name=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("phone").value.trim();
+ const business=document.getElementById("business").value.trim();
+ const service=serviceSelect.value;
+ const packageName=packageSelect.value;
+ const details=document.getElementById("details").value.trim();
+ const reference=document.getElementById("reference").value.trim();
+
+ if(!name||!phone||!service||!packageName||!details){
+  alert("Please fill in all required fields.");
   return;
  }
- const phone=phoneInput.value.replace(/\D/g,'');
- if(phone.length<10){
-  alert('Please enter a valid WhatsApp number.');
-  phoneInput.focus();
+
+ const phoneDigits=phone.replace(/\D/g,"");
+ if(phoneDigits.length<10||phoneDigits.length>15){
+  alert("Please enter a valid mobile or WhatsApp number.");
   return;
  }
- updatePreview();
- const whatsappNumber='918789280667';
- const url='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(preview.textContent);
- window.open(url,'_blank');
+
+ const item=(packages[service]||[]).find(p=>p.name===packageName);
+ const price=item?item.label:"To be discussed";
+
+ const message=
+`Hello NEXO Team,
+
+I would like to enquire about your design services.
+
+Customer Name: ${name}
+Mobile / WhatsApp: ${phone}
+Business / Brand: ${business||"Not provided"}
+
+Selected Service: ${service}
+Selected Package: ${packageName}
+Package Price: ${price}
+
+Project Requirements:
+${details}
+
+Reference Link: ${reference||"Not provided"}
+
+Please contact me to discuss the next steps.
+
+Thank you.`;
+
+ const whatsappURL="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.location.href=whatsappURL;
 });
 </script>
+
 </body>
 </html>
