@@ -331,16 +331,12 @@ section{position:relative}
 <div class="process-card reveal delay-3"><div class="process-number">04</div><h3>Final Delivery</h3><p>Your approved design is delivered in the agreed file formats.</p></div>
 </div></div></section>
 
-<!-- PORTFOLIO: Replace sample artwork with your own images -->
 <section class="section portfolio" id="portfolio"><div class="container">
 <div class="section-heading reveal"><span class="eyebrow">SELECTED DESIGN CONCEPTS</span><h2>Creative Work. Strong Visual Identity.</h2><p>Explore sample creative concepts that demonstrate different design directions and styles.</p></div>
 <div class="filters reveal">
 <button class="filter-btn active" data-filter="all">All Work</button><button class="filter-btn" data-filter="logo">Logo</button><button class="filter-btn" data-filter="branding">Branding</button><button class="filter-btn" data-filter="social">Social Media</button><button class="filter-btn" data-filter="youtube">YouTube</button>
 </div>
 <div class="portfolio-grid">
-
-<!-- To add your own design: replace the sample artwork with
-<img src="images/your-logo.jpg" alt="Your logo design"> -->
 <article class="portfolio-card reveal" data-category="logo">
 <div class="portfolio-art art-a"><strong>NATURE<br>ROOTS</strong><small>LOGO CONCEPT</small></div>
 <div class="portfolio-info"><h3>Nature Roots</h3><p>Logo Design · Sample Concept</p></div>
@@ -374,15 +370,15 @@ section{position:relative}
 <div class="pricing-grid">
 <article class="price-card reveal"><h3>Basic Logo</h3><p class="price-subtitle">For a new business or personal brand.</p><div class="price-amount">₹499 <small>/ starting</small></div><div class="price-divider"></div>
 <ul class="price-features"><li>One logo concept</li><li>Basic typography and colour direction</li><li>JPG / PNG final files</li><li>One revision round</li><li>Digital usage</li></ul>
-<button class="btn btn-dark choose-package" data-package="Basic Logo — Starting ₹499">Choose Basic Logo ↗</button></article>
+<button class="btn btn-dark choose-package" data-package="Basic Logo" data-price="₹499" data-service="Logo Design">Choose Basic Logo ↗</button></article>
 
 <article class="price-card featured reveal delay-1"><span class="popular">MOST POPULAR</span><h3>Professional Logo</h3><p class="price-subtitle">For businesses building a strong identity.</p><div class="price-amount">₹999 <small>/ starting</small></div><div class="price-divider"></div>
 <ul class="price-features"><li>Two initial design directions</li><li>Selected logo refinement</li><li>Transparent PNG</li><li>JPG and PDF files</li><li>Two revision rounds</li></ul>
-<button class="btn btn-primary choose-package" data-package="Professional Logo — Starting ₹999">Choose Professional ↗</button></article>
+<button class="btn btn-primary choose-package" data-package="Professional Logo" data-price="₹999" data-service="Logo Design">Choose Professional ↗</button></article>
 
 <article class="price-card reveal delay-2"><h3>Complete Brand Kit</h3><p class="price-subtitle">For a consistent professional brand identity.</p><div class="price-amount">₹3,999 <small>/ starting</small></div><div class="price-divider"></div>
 <ul class="price-features"><li>Logo design and variations</li><li>Transparent PNG files</li><li>SVG / PDF vector deliverables</li><li>Brand colour palette</li><li>Typography selection</li><li>Basic brand guidelines</li></ul>
-<button class="btn btn-dark choose-package" data-package="Complete Brand Kit — Starting ₹3,999">Choose Brand Kit ↗</button></article>
+<button class="btn btn-dark choose-package" data-package="Complete Brand Kit" data-price="₹3,999" data-service="Brand Identity">Choose Brand Kit ↗</button></article>
 </div>
 <p class="price-note">All prices are indicative starting prices. Additional concepts, revisions, source files and extended usage requirements may be quoted separately.</p>
 </div></section>
@@ -516,44 +512,115 @@ if(!wasOpen){item.classList.add('open');question.querySelector('span').textConte
 });
 });
 
-/* Automatic project details when a service is selected */
+/* Service enquiry templates */
 const serviceSelect=document.getElementById('service');
 const detailsBox=document.getElementById('details');
+let lastAutoText='';
 
 const serviceMessages={
-'Logo Design':'Hello NEXO! I am interested in a professional logo design. Please discuss my brand name, preferred style, colours and logo requirements with me.',
-'Brand Identity':'Hello NEXO! I need a complete brand identity for my business. I would like to discuss logo style, brand colours, typography and brand guidelines.',
-'Social Media Design':'Hello NEXO! I need creative social media designs for my brand. Please discuss post designs, banners, dimensions and design requirements.',
-'YouTube Thumbnail':'Hello NEXO! I need an attractive YouTube thumbnail design. I would like to discuss my video topic, style and thumbnail requirements.',
-'Marketing Creatives':'Hello NEXO! I need marketing creatives for my business, such as promotional banners, advertisements or campaign graphics.',
-'Business Card / Flyer / Poster':'Hello NEXO! I need a business card, flyer or poster design. Please discuss the design format and my requirements.',
-'Custom Graphic Design':'Hello NEXO! I need a custom graphic design. I would like to discuss my idea and the design requirements.',
-'Other':'Hello NEXO! I have a different design requirement. I would like to discuss my project with you.'
+'Logo Design':'Hello NEXO! I am interested in a professional logo design.\n\nBusiness Name: \nIndustry: \nPreferred Logo Style: \nPreferred Colours: \n\nPlease discuss my logo requirements and next steps.',
+'Brand Identity':'Hello NEXO! I need a complete brand identity for my business.\n\nBusiness Name: \nIndustry: \nPreferred Colours: \nBrand Style: \n\nPlease share the details and next steps.',
+'Social Media Design':'Hello NEXO! I need creative social media designs for my brand.\n\nBrand Name: \nPlatform: \nType of Posts: \nNumber of Designs: \n\nPlease discuss the design requirements.',
+'YouTube Thumbnail':'Hello NEXO! I need an attractive YouTube thumbnail design.\n\nChannel Name: \nVideo Topic: \nThumbnail Style: \n\nPlease discuss my requirements.',
+'Marketing Creatives':'Hello NEXO! I need marketing creatives for my business.\n\nBusiness Name: \nCreative Type: \nCampaign Details: \n\nPlease discuss the project.',
+'Business Card / Flyer / Poster':'Hello NEXO! I need a business card, flyer or poster design.\n\nBusiness Name: \nRequired Design: \nSize / Format: \n\nPlease discuss the details.',
+'Custom Graphic Design':'Hello NEXO! I need a custom graphic design.\n\nBusiness / Brand Name: \nMy Design Idea: \nRequired Format: \n\nPlease discuss my project.',
+'Other':'Hello NEXO! I have a different design requirement.\n\nMy Project Details: \n\nPlease contact me to discuss this project.'
 };
 
 serviceSelect.addEventListener('change',function(){
 const selected=this.value;
 if(selected && serviceMessages[selected]){
+if(!detailsBox.value.trim() || detailsBox.value===lastAutoText){
 detailsBox.value=serviceMessages[selected];
-}else if(!selected){
+lastAutoText=detailsBox.value;
+}
+}else if(!selected && detailsBox.value===lastAutoText){
 detailsBox.value='';
+lastAutoText='';
 }
 });
 
-/* Pricing buttons prefill enquiry */
+/* PACKAGE BUTTONS: OPEN WHATSAPP WITH PACKAGE-SPECIFIC MESSAGE */
+const whatsappNumber='918789280667';
+
+const packageMessages={
+'Basic Logo':`Hello NEXO Creative Design Studio!
+
+I am interested in the Basic Logo Design Package.
+
+Package: Basic Logo
+Starting Price: ₹499
+
+I would like to get a logo designed for my business.
+
+Business Name:
+Business Category:
+Preferred Logo Style:
+Preferred Colours:
+
+Please share the details and next steps.
+
+Thank you!`,
+
+'Professional Logo':`Hello NEXO Creative Design Studio!
+
+I am interested in the Professional Logo Design Package.
+
+Package: Professional Logo
+Starting Price: ₹999
+
+I want a professional and unique logo for my business.
+
+Business Name:
+Business Category:
+Preferred Logo Style:
+Preferred Colours:
+Any Reference / Inspiration:
+
+Please share the details and next steps to start my project.
+
+Thank you!`,
+
+'Complete Brand Kit':`Hello NEXO Creative Design Studio!
+
+I am interested in the Complete Brand Kit Package.
+
+Package: Complete Brand Kit
+Starting Price: ₹3,999
+
+I want to build a professional brand identity for my business.
+
+Business Name:
+Business Category:
+Logo Requirements:
+Preferred Brand Colours:
+Brand Style:
+
+Please share the complete package details and next steps.
+
+Thank you!`
+};
+
 document.querySelectorAll('.choose-package').forEach(button=>{
 button.addEventListener('click',()=>{
 const packageName=button.dataset.package;
-detailsBox.value='Hello NEXO! I am interested in the '+packageName+'. Please share the details, quotation and next steps.';
-if(packageName.includes('Logo'))serviceSelect.value='Logo Design';
-else serviceSelect.value='Brand Identity';
-document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+const message=packageMessages[packageName];
+
+if(!message){
+alert('Please try again.');
+return;
+}
+
+const whatsappURL='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(message);
+window.open(whatsappURL,'_blank','noopener');
 });
 });
 
 /* WhatsApp enquiry form */
 document.getElementById('enquiryForm').addEventListener('submit',function(event){
 event.preventDefault();
+
 const name=document.getElementById('name').value.trim();
 const phone=document.getElementById('phone').value.trim();
 const service=serviceSelect.value;
@@ -566,7 +633,7 @@ return;
 }
 
 const message=
-`Hello NEXO!
+`Hello NEXO Creative Design Studio!
 
 I would like to enquire about a design project.
 
@@ -582,8 +649,8 @@ Please share the quotation and next steps.
 
 Thank you!`;
 
-const url='https://wa.me/918789280667?text='+encodeURIComponent(message);
-window.open(url,'_blank');
+const url='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(message);
+window.open(url,'_blank','noopener');
 });
 
 /* Automatic footer year */
