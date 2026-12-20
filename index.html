@@ -78,7 +78,7 @@ header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 4px 20px 
 .showcase-bottom b{display:block;font-size:15px}
 .showcase-bottom small{font-size:9px;color:#d2e0f1}
 
-/* Ribbon */
+/* Service ribbon */
 .ribbon{padding:22px 0;border-bottom:1px solid var(--border)}
 .ribbon-inner{display:flex;justify-content:center;gap:15px 25px;flex-wrap:wrap;font-size:12px;font-weight:800;color:var(--navy)}
 .ribbon span{color:var(--orange)}
@@ -180,7 +180,6 @@ header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 4px 20px 
 .field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #dfe5ed;border-radius:8px;background:#fbfcfe;outline:none;font-size:12px}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--orange)}
 .field textarea{min-height:100px;resize:vertical}
-.message-help{display:block;color:var(--muted);font-size:11px;line-height:1.6;margin-top:7px}
 .contactform button{width:100%}
 
 /* Footer */
@@ -518,14 +517,8 @@ section{padding:65px 0}
 <p>Complete this form and continue directly on WhatsApp.</p>
 
 <div class="formgrid">
-<div class="field">
-<label for="name">Your Name *</label>
-<input id="name" required placeholder="Enter your name">
-</div>
-<div class="field">
-<label for="phone">Phone Number *</label>
-<input id="phone" type="tel" required placeholder="Enter phone number">
-</div>
+<div class="field"><label for="name">Your Name *</label><input id="name" required placeholder="Enter your name"></div>
+<div class="field"><label for="phone">Phone Number *</label><input id="phone" type="tel" required placeholder="Enter phone number"></div>
 </div>
 
 <div class="formgrid">
@@ -546,8 +539,8 @@ section{padding:65px 0}
 <label for="package">Select Package</label>
 <select id="package">
 <option value="">Not selected / Custom</option>
-<option>Basic Logo - ₹499</option>
-<option>Professional Logo - ₹999</option>
+<option>Basic Logo - ₹299</option>
+<option>Professional Logo - ₹799</option>
 <option>Complete Brand Identity - ₹1,999</option>
 <option>Landing Page - ₹2,999</option>
 <option>Business Website - ₹5,999</option>
@@ -572,12 +565,6 @@ section{padding:65px 0}
 <div class="field">
 <label for="details">Project Details *</label>
 <textarea id="details" required placeholder="Tell us what you need..."></textarea>
-</div>
-
-<div class="field">
-<label for="message">Your WhatsApp Message (Auto Generated)</label>
-<textarea id="message" style="min-height:190px;background:#f5f8fc;border:1px solid #dfe5ed;" placeholder="Your enquiry message will appear here..."></textarea>
-<small class="message-help">Your enquiry message updates automatically. You can also edit this message before sending it on WhatsApp.</small>
 </div>
 
 <button type="submit" class="btn primary">Send Enquiry on WhatsApp ↗</button>
@@ -638,39 +625,60 @@ section{padding:65px 0}
 <button class="backtop" id="backtop" aria-label="Back to top">↑</button>
 
 <script>
-const WA = "918789280667";
+const WA="918789280667";
 
-const menuBtn = document.getElementById("menubtn");
-const navLinks = document.getElementById("navlinks");
+const menuBtn=document.getElementById("menubtn");
+const navLinks=document.getElementById("navlinks");
 
 menuBtn.addEventListener("click",()=>{
-    navLinks.classList.toggle("open");
-    menuBtn.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+navLinks.classList.toggle("open");
+menuBtn.textContent=navLinks.classList.contains("open")?"✕":"☰";
 });
 
-navLinks.querySelectorAll("a").forEach(a=>{
-    a.addEventListener("click",()=>{
-        navLinks.classList.remove("open");
-        menuBtn.textContent = "☰";
-    });
-});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+navLinks.classList.remove("open");
+menuBtn.textContent="☰";
+}));
 
-// Automatic enquiry message generator
-function generateMessage(){
-    const name = document.getElementById("name").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const service = document.getElementById("service").value || "Not selected";
-    const pack = document.getElementById("package").value || "Not selected / Custom";
-    const budget = document.getElementById("budget").value || "Not specified";
-    const details = document.getElementById("details").value.trim() || "Not provided";
+function chooseService(service){
+document.getElementById("service").value=service;
+}
 
-    const message =
-`Hello NEXO Creative Design Studio!
+function selectPackage(name,price){
+const service=name.includes("Website")||name.includes("Page")||name.includes("E-Commerce")?"Website Design & Development":name==="Complete Brand Identity"?"Brand Identity":"Logo Design";
+
+document.getElementById("service").value=service;
+
+const sel=document.getElementById("package");
+const option=Array.from(sel.options).find(o=>o.text.toLowerCase().includes(name.toLowerCase()));
+
+if(option)sel.value=option.value;
+
+document.getElementById("details").value="I am interested in the "+name+" package ("+price+"). Please share more details.";
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("inquiryForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("name").value.trim();
+const phone=document.getElementById("phone").value.trim();
+const service=document.getElementById("service").value;
+const pack=document.getElementById("package").value||"Not selected";
+const budget=document.getElementById("budget").value||"Not specified";
+const details=document.getElementById("details").value.trim();
+
+if(!name||!phone||!service||!details){
+alert("Please complete all required fields.");
+return;
+}
+
+const message=`Hello NEXO Creative Design Studio!
 
 I would like to enquire about your services.
 
-Name: ${name || "Not provided"}
-Phone: ${phone || "Not provided"}
+Name: ${name}
+Phone: ${phone}
 Service: ${service}
 Package: ${pack}
 Budget: ${budget}
@@ -680,148 +688,61 @@ ${details}
 
 Please share the next steps. Thank you!`;
 
-    const messageBox = document.getElementById("message");
-
-    // Keep manually edited message until another form field changes
-    messageBox.value = message;
-}
-
-function chooseService(service){
-    document.getElementById("service").value = service;
-    generateMessage();
-}
-
-function selectPackage(name,price){
-    let service;
-
-    if(name.includes("Website") || name.includes("Page") || name.includes("E-Commerce")){
-        service = "Website Design & Development";
-    }else if(name === "Complete Brand Identity"){
-        service = "Brand Identity";
-    }else{
-        service = "Logo Design";
-    }
-
-    document.getElementById("service").value = service;
-
-    const sel = document.getElementById("package");
-    const option = Array.from(sel.options).find(o =>
-        o.text.toLowerCase().includes(name.toLowerCase())
-    );
-
-    if(option){
-        sel.value = option.value;
-    }
-
-    document.getElementById("details").value =
-        "I am interested in the " + name + " package (" + price + "). Please share more details.";
-
-    generateMessage();
-
-    document.getElementById("contact").scrollIntoView({behavior:"smooth"});
-}
-
-// Update message whenever a customer changes any form field
-["name","phone","service","package","budget","details"].forEach(id=>{
-    const field = document.getElementById(id);
-    field.addEventListener("input",generateMessage);
-    field.addEventListener("change",generateMessage);
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(message),"_blank");
 });
 
-// Submit enquiry to WhatsApp
-document.getElementById("inquiryForm").addEventListener("submit",function(e){
-    e.preventDefault();
-
-    const name = document.getElementById("name").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const service = document.getElementById("service").value;
-    const details = document.getElementById("details").value.trim();
-    const message = document.getElementById("message").value.trim();
-
-    if(!name || !phone || !service || !details){
-        alert("Please complete all required fields.");
-        return;
-    }
-
-    if(!message){
-        alert("Please check your enquiry message.");
-        return;
-    }
-
-    window.open(
-        "https://wa.me/" + WA + "?text=" + encodeURIComponent(message),
-        "_blank"
-    );
-});
-
-// Portfolio filters
 document.querySelectorAll(".filter").forEach(button=>{
-    button.addEventListener("click",()=>{
-        document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
-        button.classList.add("active");
+button.addEventListener("click",()=>{
+document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
 
-        const filter = button.dataset.filter;
+const filter=button.dataset.filter;
 
-        document.querySelectorAll(".portcard").forEach(card=>{
-            card.classList.toggle(
-                "hide",
-                filter !== "all" && card.dataset.category !== filter
-            );
-        });
-    });
+document.querySelectorAll(".portcard").forEach(card=>{
+card.classList.toggle("hide",filter!=="all"&&card.dataset.category!==filter);
+});
+});
 });
 
-// FAQ
 document.querySelectorAll(".faq-question").forEach(q=>{
-    q.addEventListener("click",()=>{
-        const item = q.parentElement;
-        const open = item.classList.contains("open");
+q.addEventListener("click",()=>{
+const item=q.parentElement;
+const open=item.classList.contains("open");
 
-        document.querySelectorAll(".faq-item").forEach(f=>{
-            f.classList.remove("open");
-            f.querySelector(".faq-question span").textContent = "+";
-        });
-
-        if(!open){
-            item.classList.add("open");
-            q.querySelector("span").textContent = "−";
-        }
-    });
+document.querySelectorAll(".faq-item").forEach(f=>{
+f.classList.remove("open");
+f.querySelector(".faq-question span").textContent="+";
 });
 
-// Scroll reveal
-const observer = new IntersectionObserver(entries=>{
-    entries.forEach(entry=>{
-        if(entry.isIntersecting){
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-        }
-    });
+if(!open){
+item.classList.add("open");
+q.querySelector("span").textContent="−";
+}
+});
+});
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
 },{threshold:.12});
 
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 
-// Scroll progress and back to top
-const backtop = document.getElementById("backtop");
+const backtop=document.getElementById("backtop");
 
 window.addEventListener("scroll",()=>{
-    const total = document.documentElement.scrollHeight - window.innerHeight;
-
-    document.getElementById("progress").style.width =
-        (total > 0 ? window.scrollY / total * 100 : 0) + "%";
-
-    backtop.classList.toggle("show",window.scrollY > 450);
+const total=document.documentElement.scrollHeight-window.innerHeight;
+document.getElementById("progress").style.width=(total>0?window.scrollY/total*100:0)+"%";
+backtop.classList.toggle("show",window.scrollY>450);
 });
 
-backtop.addEventListener("click",()=>{
-    window.scrollTo({top:0,behavior:"smooth"});
-});
+backtop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
 
-// Current year
-document.getElementById("year").textContent = new Date().getFullYear();
-
-// Create initial enquiry preview
-generateMessage();
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
