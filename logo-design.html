@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a36">
+<meta name="description" content="Professional logo design and brand identity services by NEXO Creative Design Studio. Affordable logo design packages for businesses and startups.">
+<title>Logo Design & Branding | NEXO Creative Design Studio</title>
+
+<style>
+:root{
+--navy:#071a36;
+--blue:#123d78;
+--orange:#ff8b35;
+--light:#f4f7fc;
+--text:#17243a;
+--muted:#68758a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:var(--light);
+color:var(--text);
+line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+header{
+background:var(--navy);
+color:white;
+padding:16px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:20;
+box-shadow:0 5px 20px #00102b25;
+}
+.brand{font-size:25px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--orange)}
+nav{display:flex;gap:24px;align-items:center}
+nav a{font-size:14px;color:#e2e9f5}
+nav a:hover{color:var(--orange)}
+.nav-btn{
+background:var(--orange);
+color:#171717;
+padding:10px 17px;
+border-radius:7px;
+font-weight:700;
+}
+.hero{
+background:linear-gradient(120deg,#071a36,#123d78);
+color:white;
+padding:85px 7% 95px;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+.tag{
+display:inline-block;
+color:#ffb276;
+border:1px solid #ffffff30;
+padding:7px 15px;
+border-radius:30px;
+font-size:12px;
+letter-spacing:1px;
+margin-bottom:20px;
+}
+.hero h1{
+font-size:clamp(34px,5vw,57px);
+line-height:1.15;
+max-width:850px;
+margin:auto;
+}
+.hero h1 span{color:var(--orange)}
+.hero p{
+color:#d6e0f1;
+max-width:650px;
+margin:20px auto 27px;
+font-size:16px;
+}
+.btn{
+display:inline-block;
+background:var(--orange);
+color:#171717;
+padding:13px 23px;
+border-radius:8px;
+font-weight:700;
+transition:.25s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #ff8b3540}
+.btn-outline{
+border:1px solid #ffffff75;
+color:white;
+padding:12px 22px;
+border-radius:8px;
+margin-left:10px;
+}
+.section{padding:70px 7%}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head small{
+color:#e77b2b;
+font-weight:800;
+letter-spacing:1.5px;
+}
+.section-head h2{font-size:clamp(27px,4vw,38px);margin:8px 0}
+.section-head p{color:var(--muted);max-width:650px;margin:auto}
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+.feature{
+background:white;
+padding:25px;
+border-radius:14px;
+border:1px solid #e6ebf3;
+box-shadow:0 8px 25px #10264b08;
+transition:.3s;
+}
+.feature:hover{transform:translateY(-5px)}
+.feature-icon{
+width:48px;height:48px;
+display:grid;place-items:center;
+background:#fff1e6;
+border-radius:12px;
+font-size:23px;
+margin-bottom:14px;
+}
+.feature h3{font-size:18px;margin-bottom:7px}
+.feature p{font-size:14px;color:var(--muted)}
+.pricing{background:#edf2f9}
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+align-items:stretch;
+}
+.card{
+background:white;
+border:1px solid #e1e7f0;
+border-radius:16px;
+padding:28px 24px;
+position:relative;
+display:flex;
+flex-direction:column;
+box-shadow:0 12px 35px #10264b0b;
+transition:.3s;
+}
+.card:hover{transform:translateY(-7px)}
+.card.popular{border:2px solid var(--orange)}
+.popular-label{
+position:absolute;
+top:-14px;right:20px;
+background:var(--orange);
+color:#171717;
+font-size:11px;
+font-weight:800;
+padding:6px 13px;
+border-radius:20px;
+}
+.card h3{font-size:21px}
+.card .desc{font-size:13px;color:var(--muted);margin:7px 0 18px}
+.price{font-size:34px;font-weight:800;color:var(--navy)}
+.price small{font-size:12px;color:var(--muted);font-weight:500}
+.card ul{list-style:none;margin:22px 0;flex:1}
+.card li{
+font-size:14px;
+padding:8px 0;
+border-bottom:1px solid #edf0f5;
+}
+.card li:before{content:"✓";color:#159765;font-weight:800;margin-right:9px}
+.card .btn{text-align:center;margin-top:10px}
+.note{
+text-align:center;
+color:var(--muted);
+font-size:12px;
+margin-top:25px;
+}
+.process{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+.step{
+background:white;
+padding:22px;
+border-radius:12px;
+border:1px solid #e5eaf2;
+}
+.step b{font-size:25px;color:var(--orange)}
+.step h3{font-size:16px;margin:8px 0}
+.step p{font-size:13px;color:var(--muted)}
+.cta{
+margin:0 7% 70px;
+padding:50px 25px;
+text-align:center;
+background:linear-gradient(120deg,#071a36,#16447e);
+border-radius:18px;
+color:white;
+}
+.cta h2{font-size:30px;margin-bottom:10px}
+.cta p{color:#d8e2f2;margin-bottom:22px}
+footer{
+background:#061329;
+color:#b8c5d8;
+padding:30px 7%;
+text-align:center;
+font-size:13px;
+}
+footer strong{color:white}
+footer a{color:var(--orange)}
+@media(max-width:850px){
+.features,.cards{grid-template-columns:1fr 1fr}
+.process{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+header{padding:14px 5%}
+nav a:not(.nav-btn){display:none}
+.brand{font-size:22px}
+.hero{padding:65px 5% 75px}
+.section{padding:55px 5%}
+.features,.cards,.process{grid-template-columns:1fr}
+.btn-outline{display:inline-block;margin:12px 0 0}
+.cta{margin:0 5% 50px;padding:38px 18px}
+.cta h2{font-size:25px}
+}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:translateY(0)}
+</style>
+</head>
+
+<body>
+
+<header>
+<a class="brand" href="index.html">NEXO<span>.</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="#packages">Packages</a>
+<a href="#process">How It Works</a>
+<a class="nav-btn" href="inquiry.html?service=Logo%20Design">Get Started</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="tag">LOGO DESIGN & BRAND IDENTITY</div>
+<h1>Make Your Brand <span>Unforgettable.</span></h1>
+<p>
+Your logo is the face of your business.
+We create professional, memorable and meaningful
+logo designs that help your brand stand out.
+</p>
+<a class="btn" href="#packages">Explore Packages →</a>
+<a class="btn-outline" href="inquiry.html?service=Logo%20Design">Discuss Your Logo</a>
+</section>
+
+<section class="section">
+<div class="section-head reveal">
+<small>OUR DESIGN SERVICES</small>
+<h2>Build a Strong Brand Identity</h2>
+<p>Creative design solutions to give your business a professional identity.</p>
+</div>
+
+<div class="features">
+<div class="feature reveal">
+<div class="feature-icon">✏️</div>
+<h3>Custom Logo Design</h3>
+<p>Unique logo concepts designed around your business and brand identity.</p>
+</div>
+<div class="feature reveal">
+<div class="feature-icon">🎨</div>
+<h3>Colour & Typography</h3>
+<p>Carefully selected colours and fonts that give your brand a consistent look.</p>
+</div>
+<div class="feature reveal">
+<div class="feature-icon">✨</div>
+<h3>Brand Identity</h3>
+<p>Professional visual assets to help your business look consistent everywhere.</p>
+</div>
+</div>
+</section>
+
+<section class="section pricing" id="packages">
+<div class="section-head reveal">
+<small>OUR LOGO PACKAGES</small>
+<h2>Choose Your Brand Design Package</h2>
+<p>Affordable logo design packages for startups, shops and growing businesses.</p>
+</div>
+
+<div class="cards">
+
+<div class="card reveal">
+<h3>Basic Logo</h3>
+<p class="desc">A simple and professional start for your brand.</p>
+<div class="price">₹299</div>
+<ul>
+<li>1 logo concept</li>
+<li>Basic typography and colours</li>
+<li>JPG and PNG files</li>
+<li>1 revision</li>
+<li>Digital use</li>
+</ul>
+<a class="btn" href="inquiry.html?service=Logo%20Design&package=Basic%20Logo&price=299">Get Started →</a>
+</div>
+
+<div class="card popular reveal">
+<span class="popular-label">POPULAR CHOICE</span>
+<h3>Professional Logo</h3>
+<p class="desc">A refined identity for a growing business.</p>
+<div class="price">₹799</div>
+<ul>
+<li>2 logo concepts</li>
+<li>Professional design refinement</li>
+<li>Transparent PNG</li>
+<li>JPG and PDF files</li>
+<li>2 revisions</li>
+<li>Digital brand usage</li>
+</ul>
+<a class="btn" href="inquiry.html?service=Logo%20Design&package=Professional%20Logo&price=799">Get Started →</a>
+</div>
+
+<div class="card reveal">
+<h3>Complete Brand Identity</h3>
+<p class="desc">A complete visual identity for your business.</p>
+<div class="price">₹1,999</div>
+<ul>
+<li>Professional logo design</li>
+<li>Logo variations</li>
+<li>Brand colour palette</li>
+<li>Typography selection</li>
+<li>Business card design</li>
+<li>Social media profile kit</li>
+</ul>
+<a class="btn" href="inquiry.html?service=Logo%20Design&package=Complete%20Brand%20Identity&price=1999">Get Started →</a>
+</div>
+
+</div>
+<p class="note">
+* Package prices are as listed. Additional requirements or extra revisions may be quoted separately.
+</p>
+</section>
+
+<section class="section" id="process">
+<div class="section-head reveal">
+<small>OUR WORK PROCESS</small>
+<h2>From Your Idea to Your Logo</h2>
+<p>A simple and clear process to create your brand identity.</p>
+</div>
+
+<div class="process">
+<div class="step reveal">
+<b>01</b>
+<h3>Share Your Idea</h3>
+<p>Tell us your brand name, business type and design requirements.</p>
+</div>
+<div class="step reveal">
+<b>02</b>
+<h3>Design Concepts</h3>
+<p>We create logo concepts based on your brand direction.</p>
+</div>
+<div class="step reveal">
+<b>03</b>
+<h3>Refinement</h3>
+<p>We refine your selected concept using the included revisions.</p>
+</div>
+<div class="step reveal">
+<b>04</b>
+<h3>Final Delivery</h3>
+<p>Your approved logo files are prepared and shared with you.</p>
+</div>
+</div>
+</section>
+
+<section class="cta reveal">
+<h2>Let's Create Your Brand Identity</h2>
+<p>Have a business idea? Let's give it a professional visual identity.</p>
+<a class="btn" href="inquiry.html?service=Logo%20Design">Start Your Logo Project →</a>
+</section>
+
+<footer>
+<p><strong>NEXO | Creative Design Studio</strong></p>
+<p>Professional Websites. Creative Digital Experiences.</p>
+<p>Bettiah, Bihar, India · <a href="https://wa.me/918789280667">WhatsApp: +91 8789280667</a></p>
+<p style="margin-top:12px">© 2026 NEXO Creative Design Studio. All Rights Reserved.</p>
+<p><a href="index.html">Back to Home</a></p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
