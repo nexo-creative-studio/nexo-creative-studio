@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#07152e">
 <meta name="description" content="Send your project inquiry to NEXO Creative Design Studio.">
 <title>Project Inquiry | NEXO</title>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -29,34 +29,37 @@ body{
   line-height:1.6;
 }
 a{text-decoration:none;color:inherit}
-.container{width:min(1080px,92%);margin:auto}
+.container{width:min(1160px,90%);margin:auto}
 
-/* HEADER */
+/* HEADER - MATCH HOMEPAGE */
 header{
-  background:#fff;
-  border-bottom:1px solid var(--border);
+  height:82px;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(10,30,60,.07);
   position:sticky;
   top:0;
-  z-index:10;
+  z-index:100;
 }
 .navbar{
-  height:76px;
+  height:100%;
   display:flex;
-  justify-content:space-between;
   align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
 .logo{
   display:flex;
   align-items:center;
-  gap:10px;
-  font-family:'Manrope',sans-serif;
-  font-size:25px;
-  font-weight:800;
-  color:var(--navy);
-  letter-spacing:1px;
+  flex-shrink:0;
 }
-.logo img{width:45px;height:45px;object-fit:contain}
-.logo span{color:var(--orange)}
+.logo img{
+  width:145px;
+  height:58px;
+  max-height:58px;
+  object-fit:contain;
+  object-position:left center;
+}
 .back-link{
   font-size:13px;
   font-weight:700;
@@ -103,9 +106,7 @@ header{
   padding:38px;
   box-shadow:0 20px 55px rgba(12,31,65,.09);
 }
-.form-heading{
-  margin-bottom:28px;
-}
+.form-heading{margin-bottom:28px}
 .form-heading h2{
   font-family:'Manrope',sans-serif;
   color:var(--navy);
@@ -113,7 +114,6 @@ header{
   margin-bottom:5px;
 }
 .form-heading p{font-size:13px;color:var(--muted)}
-
 .form-section-title{
   font-size:11px;
   letter-spacing:1.5px;
@@ -138,7 +138,7 @@ input,select,textarea{
   width:100%;
   border:1px solid #dfe5ee;
   background:#fff;
-  padding:14px 14px;
+  padding:14px;
   border-radius:8px;
   color:var(--text);
   font:14px 'DM Sans',sans-serif;
@@ -234,9 +234,11 @@ footer p{font-size:11px;color:#aab7ca}
 
 /* RESPONSIVE */
 @media(max-width:600px){
-  .navbar{height:67px}
-  .logo{font-size:21px}
-  .logo img{width:39px;height:39px}
+  .navbar{height:70px}
+  .logo img{
+    width:125px;
+    height:52px;
+  }
   .hero{padding:52px 0 88px}
   .form-card{padding:25px 19px;border-radius:13px}
   .form-grid{grid-template-columns:1fr}
@@ -252,8 +254,7 @@ footer p{font-size:11px;color:#aab7ca}
 <header>
   <div class="container navbar">
     <a href="index.html" class="logo">
-      <img src="IMG-20261220-WA0001.jpg" alt="NEXO Logo">
-      NEXO<span>.</span>
+      <img src="./IMG-20261220-WA0001.jpg" alt="NEXO Logo">
     </a>
     <a href="index.html" class="back-link">← Back to Home</a>
   </div>
@@ -281,7 +282,6 @@ footer p{font-size:11px;color:#aab7ca}
         <div class="form-section-title">01 — Customer Details</div>
 
         <div class="form-grid">
-
           <div class="field">
             <label for="customerName">Your Name *</label>
             <input id="customerName" name="customerName" type="text" placeholder="Enter your full name" autocomplete="name" required>
@@ -296,13 +296,11 @@ footer p{font-size:11px;color:#aab7ca}
             <label for="business">Business / Brand Name *</label>
             <input id="business" name="business" type="text" placeholder="Enter your business or brand name" required>
           </div>
-
         </div>
 
         <div class="form-section-title">02 — Project Details</div>
 
         <div class="form-grid">
-
           <div class="field">
             <label for="service">Select Service *</label>
             <select id="service" name="service" required>
@@ -324,10 +322,9 @@ footer p{font-size:11px;color:#aab7ca}
 
           <div class="field full">
             <label for="details">Tell Us About Your Project</label>
-            <textarea id="details" name="details" placeholder="Your project requirements will appear here automatically." ></textarea>
+            <textarea id="details" name="details" placeholder="Your project requirements will appear here automatically."></textarea>
             <div class="field-note">Automatically prepared from your selected service and package. You can edit it if needed.</div>
           </div>
-
         </div>
 
         <div class="package-summary" id="packageSummary">
@@ -379,7 +376,6 @@ const packageData = {
       description:"3 logo concepts, 1 final design, 5 revisions, transparent PNG, brand color palette and business card design."
     }
   ],
-
   "Website Design": [
     {
       name:"Basic Website",
@@ -397,7 +393,6 @@ const packageData = {
       description:"A premium website with advanced design and features."
     }
   ],
-
   "Creative Design": [
     {
       name:"Starter",
@@ -415,7 +410,6 @@ const packageData = {
       description:"Premium creative design package for your business."
     }
   ],
-
   "Social Media Design": [
     {
       name:"Starter",
@@ -433,7 +427,6 @@ const packageData = {
       description:"Premium social media design package."
     }
   ],
-
   "Other Design Services": [
     {
       name:"Custom Project",
@@ -529,7 +522,6 @@ function updateSummary(){
     serviceSelect.value + " — " + selected.name;
 
   document.getElementById("summaryPrice").textContent = currentPackagePrice;
-
   document.getElementById("summaryDescription").textContent =
     selected.description;
 
@@ -541,7 +533,6 @@ function updateSummary(){
 /* Update project details when customer details change */
 document.getElementById("customerName").addEventListener("input", updateAutomaticDetails);
 document.getElementById("business").addEventListener("input", updateAutomaticDetails);
-
 serviceSelect.addEventListener("change", updatePackageOptions);
 packageSelect.addEventListener("change", updateSummary);
 
@@ -587,6 +578,7 @@ document.getElementById("inquiryForm").addEventListener("submit", function(event
   }
 
   const digits = mobile.replace(/\D/g,"");
+
   if(digits.length < 10 || digits.length > 15){
     alert("Please enter a valid contact number.");
     return;
@@ -603,7 +595,6 @@ document.getElementById("inquiryForm").addEventListener("submit", function(event
 `Hello NEXO,
 
 I would like to enquire about your services.
-
 CUSTOMER DETAILS
 Name: ${name}
 Contact Number: ${mobile}
@@ -627,6 +618,8 @@ Thank you!`;
 
   window.location.href = whatsappURL;
 });
+
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
